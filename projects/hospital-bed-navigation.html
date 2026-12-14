@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Autonomous hospital bed: navigation, door-sign checks and people safety · Sourav Das</title>
+<meta name="description" content="From my internship digital twin to a bed that transports patients on its own: Nav2 corridors, LiDAR door passes, AprilTag room checks and a camera + LiDAR people guard.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/hospital-bed-navigation.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Autonomous hospital bed: navigation, door-sign checks and people safety · Sourav Das">
+<meta property="og:description" content="From my internship digital twin to a bed that transports patients on its own: Nav2 corridors, LiDAR door passes, AprilTag room checks and a camera + LiDAR people guard.">
+<meta property="og:url" content="https://das2905.github.io/projects/hospital-bed-navigation.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/bed_wrong_door.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / Autonomous hospital bed: ROS 2 navigation &amp; safety</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div>
+    <h1>Autonomous hospital bed: navigation, door-sign checks and people safety</h1>
+    <p class="sub">From my internship digital twin to a bed that transports patients on its own: Nav2 corridors, LiDAR door passes, AprilTag room checks and a camera + LiDAR people guard.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/autonomous-hospital-bed" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: autonomous-hospital-bed</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">08/2024 – 10/2024 internship · 2026 follow-up</div></div>
+      <div><div class="k">Context</div><div class="t">Industry internship · personal project</div></div>
+      <div><div class="k">My role</div><div class="t">Digital twin, navigation, perception, safety, mission logic</div></div>
+      <div><div class="k">Tools</div><div class="t">Siemens NX, Teamcenter, ROS 2 Jazzy, Nav2, SLAM Toolbox, AMCL, Gazebo Harmonic, AprilTag, YOLO11n</div></div>
+      <div><div class="k">Status</div><div class="t">Simulation</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/hospital_bed_sim.jpg" src="../assets/video/hospital_bed_sim.mp4" aria-label="Autonomous hospital bed: patient transport"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> &nbsp;<b>Autonomous hospital bed: patient transport</b> · 2:00. Gazebo Harmonic + Nav2. The bed reads the door sign, refuses the wrong room, slows for people and parks in the exam room.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#internship">Where it started: the internship digital twin (2024)</a><a href="#architecture">System architecture</a><a href="#corridors">Map, localisation and corridors</a><a href="#doors">Through 1.4 m doors on the LiDAR</a><a href="#rooms">Which room? Reading the door sign</a><a href="#people">People guard</a><a href="#results">Evaluation</a><a href="#future">Limitations and next steps</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>A hospital bed that drives itself takes a patient from their room to an MRI, CT, X-ray or ultrasound examination and
+back to the bed store. It finds its way along the corridors on a LiDAR map, drives through 1.4&nbsp;m doors by looking at
+the door frame, checks the sign beside every door before it enters, slows for people and waits for anyone standing in a
+doorway. The hospital and the bed come from my own CAD models; the <a href="hospital-bed.html">mechanical design of the
+bed</a> is a separate case study.</p>
+<div class="chain rv"><span class="st"><b>1</b>request: “patient in 10, MRI”</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>2</b>bed store → patient room</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>3</b>staff confirm the transfer</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>4</b>patient room → exam room</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>5</b>exam room → bed store</span></div>
+<div class="kstats"><div class="kstat rv"><div class="v">8 / 8</div><div class="l">random patient transports completed, 24 rooms entered</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">0</div><div class="l">wrong rooms entered</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">2 / 2</div><div class="l">injected wrong-door faults refused by the sign check</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">7–9<small>cm</small></div><div class="l">parking error in the room</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+</div><div class="cs-sec" id="internship" data-spy><h2><span class="n">02</span>Where it started: the internship digital twin (2024)</h2>
+<ul>
+<li>During my internship I built a reusable <b>Gazebo digital twin</b> of a bed robot and a facility with <b>9+ rooms</b> from Siemens&nbsp;NX CAD (via Teamcenter), for navigation tests before real trials; the cross-functional team reused it.</li>
+<li>Modelled the chassis and dual LiDARs and tuned the costmaps: <b>95&nbsp;% success in 20 simulated runs</b> through 6+ doorways.</li>
+</ul>
+<p class="muted">The internship models are company-internal and not shown here. Everything below is my own open-source follow-up (2026).</p></div><div class="cs-sec" id="architecture" data-spy><h2><span class="n">03</span>System architecture</h2>
+<figure class="pipe rv" role="group" aria-label="System architecture"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><div class="row"><div class="pst"><div class="h">From CAD</div><ul><li>hospital STEP, 1,295 solids → walls, doors, signs, equipment</li><li>corridors widened to 6&nbsp;m</li><li>bed URDF: diff drive, 2 LiDARs, 2 RGB-D</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Localisation</div><ul><li>two 270° LiDARs → one 360° scan</li><li>SLAM Toolbox map, made once</li><li>AMCL on the map</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Perception</div><ul><li>door sign: AprilTag + position + colour</li><li>YOLO11n + depth: people</li><li>LiDAR: leg-sized clusters</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Navigation</div><ul><li>Nav2: Smac Lattice with the full outline</li><li>Regulated Pure Pursuit</li><li>LiDAR door pass</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Safety + mission</div><ul><li>collision monitor, speed-scaled zones</li><li>people guard: speed limit, 0.5&nbsp;m rings</li><li>mission manager: legs, retries, hold</li></ul></div></div><figcaption>Orange blocks contain my code and configuration. ROS&nbsp;2 Jazzy, Nav2, SLAM Toolbox and Gazebo Harmonic, with CycloneDDS as the middleware.</figcaption></figure>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Node</th><th>Job</th></tr></thead><tbody><tr><td><code>scan_merger</code></td><td>the two corner LiDARs → one 360° <code>/scan</code></td></tr><tr><td><code>people_guard</code></td><td>YOLO + depth people, LiDAR tracking → <code>/people</code>, <code>/speed_limit</code>, people rings for the costmaps and the collision monitor</td></tr><tr><td><code>door_pass</code></td><td>through a door on the LiDAR: find the jambs, follow the door axis, stop at a depth measured from the door</td></tr><tr><td><code>room_id</code></td><td>AprilTag ID + tag position against the map + colour band → room verified or refused</td></tr><tr><td><code>mission</code></td><td>legs, sign checks, retries, hold in the corridor, staff confirmation, <code>/mission/status</code></td></tr><tr><td>Nav2</td><td>AMCL, Smac Lattice planner, RPP controller, velocity smoother, collision monitor, keep-out filter, custom behaviour tree</td></tr></tbody></table></div>
+</div><div class="cs-sec" id="corridors" data-spy><h2><span class="n">04</span>Map, localisation and corridors</h2>
+<p>SLAM Toolbox mapped the hospital once (a 424&nbsp;m drive; mean wall error <b>3.7&nbsp;cm</b> against the CAD) and AMCL
+localises on that map. The <b>Smac Lattice</b> planner plans with the bed's full 2.14 × 1.01&nbsp;m outline and Regulated
+Pure Pursuit follows the path. A keep-out mask closes every room to the planner, so Nav2 only brings the bed to a point in
+front of the door. A custom behaviour tree waits when the bed is blocked and never spins or backs up into people. The
+foot end leads, so the patient faces the way they travel; comfort (0.35&nbsp;m/s²) is set in the velocity smoother,
+top speed 0.8&nbsp;m/s.</p>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>The bed stopped and turned on the spot at every re-plan.</p></div><div><div class="k s">Solution</div><p>Raised the controller's rotate-to-heading threshold from 0.2 to 0.4&nbsp;rad: small heading changes are now driven through.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>FastDDS delivered no data between processes on macOS.</p></div><div><div class="k s">Solution</div><p>CycloneDDS as the ROS&nbsp;2 middleware, set by the project's run script.</p></div></div>
+</div><div class="cs-sec" id="doors" data-spy><h2><span class="n">05</span>Through 1.4 m doors on the LiDAR</h2>
+<p>A 1.4&nbsp;m door leaves 16&nbsp;cm per side for the bed: too tight for map-based control, because AMCL can be off by
+up to 0.73&nbsp;m with people around the LiDAR. So the door pass works on the <b>live scan</b>: it finds the door jambs,
+follows the door's axis and stops at a depth measured from the door it sees. The parking stays within centimetres although
+the map pose does not.</p>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/bed_patient_room.jpg" alt="Sign read; foot end first through a 1.4 m door to the patient." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Sign read; foot end first through a 1.4 m door to the patient.</figcaption></figure>
+</div><div class="cs-sec" id="rooms" data-spy><h2><span class="n">06</span>Which room? Reading the door sign</h2>
+<p>Before entering, the bed turns to face the door and reads the sign beside it. The <b>AprilTag ID</b>, the <b>tag's 3D
+position compared with the map</b> and the <b>colour band</b> of the room type must all agree. At a wrong door it reads that
+door's sign, so it knows where it is, and drives on to the right one. A failed step is retried once, then the bed holds in
+the corridor and calls staff; it never holds inside a wrong room.</p>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/bed_wrong_door.jpg" alt="Sent to the wrong door (CT, not MRI): the sign check refuses it and the bed drives on." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Sent to the wrong door (CT, not MRI): the sign check refuses it and the bed drives on.</figcaption></figure>
+</div><div class="cs-sec" id="people" data-spy><h2><span class="n">07</span>People guard</h2>
+<p>The collision monitor stops the bed for anything on the LiDAR, with zones that grow with speed and cover the swinging
+ends of a long bed. YOLO11n with depth finds people in front of and behind the bed; near them the bed slows to
+0.3–0.5&nbsp;m/s and keeps a 0.5&nbsp;m ring around each person, followed on the LiDAR beside and behind it. Someone neither
+camera saw, standing right beside the bed, slows it too: a leg-sized cluster on the LiDAR that is not on the map, within
+1.6&nbsp;m.</p>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Under load the guard read stale camera frames and scans and released the speed limit: the bed passed a paused walker at 0.81&nbsp;m/s.</p></div><div><div class="k s">Solution</div><p>A camera frame older than 0.6&nbsp;s or a scan older than 0.5&nbsp;s counts as blind, and a blind guard holds 0.3&nbsp;m/s.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>A false person cluster lived 60&nbsp;s and its ring blocked a door for 200&nbsp;s.</p></div><div><div class="k s">Solution</div><p>A ring is dropped after 8&nbsp;s without a 0.5&nbsp;m move.</p></div></div>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/bed_corridor_person.jpg" alt="A nurse ahead: the camera finds her and the bed holds 0.3 m/s." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>A nurse ahead: the camera finds her and the bed holds 0.3 m/s.</figcaption></figure>
+</div><div class="cs-sec" id="results" data-spy><h2><span class="n">08</span>Evaluation</h2>
+<p>Eight random transports; for the whole run 6 people walk the corridors and 2 stand by the walls. Everything is measured
+against Gazebo's true poses, which the bed never reads.</p>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>#</th><th>Patient → exam room</th><th>Injected fault</th><th>Time (s)</th><th>Wrong door refused</th><th>Park (cm)</th><th>Passing a standing person (m/s)</th></tr></thead><tbody><tr><td>1</td><td>36 → MRI 14</td><td>14 → 12</td><td class="num">526</td><td class="num">1</td><td class="num">9</td><td class="num">0.31</td></tr><tr><td>2</td><td>00 → X-ray 02</td><td>–</td><td class="num">603</td><td class="num">0</td><td class="num">7</td><td class="num">0.30</td></tr><tr><td>3</td><td>06 → MRI 14</td><td>–</td><td class="num">577</td><td class="num">0</td><td class="num">8</td><td class="num">0.30</td></tr><tr><td>4</td><td>40 → Ultrasound 30</td><td>–</td><td class="num">414</td><td class="num">0</td><td class="num">8</td><td class="num">0.00</td></tr><tr><td>5</td><td>40 → MRI 14</td><td>–</td><td class="num">489</td><td class="num">0</td><td class="num">8</td><td class="num">0.00</td></tr><tr><td>6</td><td>00 → CT 34</td><td>–</td><td class="num">406</td><td class="num">0</td><td class="num">9</td><td class="num">0.00</td></tr><tr><td>7</td><td>06 → CT 34</td><td>–</td><td class="num">470</td><td class="num">0</td><td class="num">7</td><td class="num">0.00</td></tr><tr><td>8</td><td>06 → X-ray 02</td><td>02 → 12</td><td class="num">583</td><td class="num">1</td><td class="num">8</td><td class="num">0.07</td></tr></tbody></table></div>
+<div class="kstats"><div class="kstat rv"><div class="v">0.14<small>m</small></div><div class="l">closest to a wall or equipment</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">≤ 0.31<small>m/s</small></div><div class="l">fastest past a standing person (limit 0.3)</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">21</div><div class="l">people within 0.3&nbsp;m, every one closed by the scripted actor walking into a standing or creeping bed; none by the bed's motion</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+</div><div class="cs-sec" id="future" data-spy><h2><span class="n">09</span>Limitations and next steps</h2>
+<ul>
+<li>Simulation only. The people are scripted actors that do not react to the bed, and the patient transfer is staff confirming it.</li>
+<li>The cameras look forward and back, not sideways; beside the bed only the LiDAR guards.</li>
+<li>The safety layer is the LiDAR plane, 0.4&nbsp;m up; obstacles above or below it reach the costmaps only through the front depth camera.</li>
+<li>One floor with open doors: lifts and powered doors need their own interfaces.</li>
+<li>AMCL error reached 0.73&nbsp;m with people around; parking is unaffected, but corridor goals can be off by that much.</li>
+</ul></div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="ur10-sorting-cell.html"><small>← Previous</small>UR10 sorting cell: MoveIt 2, YOLO &amp; holding limits</a>
+        <a class="r" href="hospital-bed.html"><small>Next →</small>Autonomous hospital bed: drive, lift &amp; chassis</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

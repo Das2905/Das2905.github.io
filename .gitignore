@@ -1,0 +1,5 @@
+# build tooling and intermediate CAD/video files stay local (they reference local source folders)
+tools/
+build/
+docs/
+.DS_Store

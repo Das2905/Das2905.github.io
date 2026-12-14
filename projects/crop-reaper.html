@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Motorised walk-behind crop reaper · Sourav Das</title>
+<meta name="description" content="A manual reaper motorised with a crank-pitman knife drive, built and field-trialled in 2020, then re-checked from the CAD in 2026.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/crop-reaper.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Motorised walk-behind crop reaper · Sourav Das">
+<meta property="og:description" content="A manual reaper motorised with a crank-pitman knife drive, built and field-trialled in 2020, then re-checked from the CAD in 2026.">
+<meta property="og:url" content="https://das2905.github.io/projects/crop-reaper.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/reaper_cad.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="../assets/js/viewer.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / Motorised crop reaper</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span><span class="ev calc" title="hand or scripted calculation">Calc</span><span class="ev fea" title="finite-element analysis">FEA</span></div>
+    <h1>Motorised walk-behind crop reaper</h1>
+    <p class="sub">A manual reaper motorised with a crank-pitman knife drive, built and field-trialled in 2020, then re-checked from the CAD in 2026.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="../assets/docs/reports/07_crop_reaper.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg> Report 07: crop reaper</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">06/2020 – 10/2020 · 2026 review</div></div>
+      <div><div class="k">Context</div><div class="t">B.Tech. project</div></div>
+      <div><div class="k">My role</div><div class="t">Mechanism, drive sizing, FEA, prototype</div></div>
+      <div><div class="k">Tools</div><div class="t">SolidWorks, kinematics, FEA</div></div>
+      <div><div class="k">Status</div><div class="t">Built and field-trialled</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/cad_reaper.jpg" src="../assets/video/cad_reaper.mp4" aria-label="Crop reaper: exploded assembly"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev cad" title="rendered from the original CAD model">CAD</span> &nbsp;<b>Crop reaper: exploded assembly</b> · 0:14. 126 parts: handle frame, battery box, reel, cutter bar with 20 sections, lugged wheels, crank-pitman drive.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#design">Design and prototype (2020)</a><a href="#kinematics">Knife drive sizing</a><a href="#review">Design review (2026)</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>Small rice and wheat plots are still harvested by hand. I motorised a manual walk-behind reaper: a reciprocating knife
+cuts the stems against fixed guards, a reel lays them back, and the operator steers. The prototype was built and
+field-trialled successfully in 2020; in 2026 I re-checked the design from the CAD.</p>
+<figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><video muted loop playsinline data-autoplay preload="none" controls poster="../assets/img/poster/cad_reaper.jpg" src="../assets/video/cad_reaper.mp4" aria-label="Crop reaper: exploded assembly"></video></div><figcaption><b>Crop reaper: exploded assembly</b> · 0:14. 126 parts: handle frame, battery box, reel, cutter bar with 20 sections, lugged wheels, crank-pitman drive.</figcaption></figure>
+</div><div class="cs-sec" id="design" data-spy><h2><span class="n">02</span>Design and prototype (2020)</h2>
+<ul>
+<li>SolidWorks chassis and a <b>crank-pitman</b> knife drive driven by a motor.</li>
+<li>Inclined <b>20-blade</b> cutter with wear- and corrosion-resistant stainless-steel blades; a <b>six-bat reel</b> guides the crop to the knife.</li>
+<li>Motor and crank-shaft bearings sized; parts checked by FEA; a redesign cut the vibration.</li>
+<li>Successful field trial of the hand-pushed, motor-driven prototype.</li>
+</ul>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><img src="../assets/img/p/reaper_cad.jpg" alt="Reaper assembly (SolidWorks, 126 parts)." width="1600" height="738" loading="lazy" decoding="async"></div><figcaption>Reaper assembly (SolidWorks, 126 parts).</figcaption></figure><figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><img src="../assets/img/p/reaper_cutter.jpg" alt="Inclined cutter bar with the reel bats." width="1008" height="394" loading="lazy" decoding="async"></div><figcaption>Inclined cutter bar with the reel bats.</figcaption></figure></div>
+</div><div class="cs-sec" id="kinematics" data-spy><h2><span class="n">03</span>Knife drive sizing</h2>
+<div class="kstats"><div class="kstat rv"><div class="v">70.0<small>mm</small></div><div class="l">knife stroke from the CAD linkage (crank 30&nbsp;mm, pitman 92.2&nbsp;mm)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">125<small>N</small></div><div class="l">peak knife inertia force at 300&nbsp;rpm</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">20 / 172<small>W</small></div><div class="l">mean / peak drive power</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">&gt;10⁶<small>h</small></div><div class="l">bearing L10 of the 6204-2RS on the Ø20 shaft</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div></div>
+<p>Knife inertia, not cutting, sets the peak torque, so knife mass and balancing drive the vibration.</p>
+<figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_cr_120.png" alt="CR-120-B: crank drawing." width="1818" height="1286" loading="lazy" decoding="async"></div><figcaption>CR-120-B: crank drawing.</figcaption></figure>
+</div><div class="cs-sec" id="review" data-spy><h2><span class="n">04</span>Design review (2026)</h2>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>The CAD drives the wheels that carry 20&nbsp;% of the weight: 150&nbsp;N thrust against 295&nbsp;N needed in wet clay.</p></div><div><div class="k s">Solution</div><p>Drive the front axle instead: 289&nbsp;N available against 218&nbsp;N needed.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Lifting the cutter over a bund takes 1029&nbsp;N at the handlebar.</p></div><div><div class="k s">Solution</div><p>Rev.&nbsp;B handle geometry: 122&nbsp;N.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Wheel gearhead GP&nbsp;52&nbsp;C 53:1 fails the duty cycle (SF 0.95).</p></div><div><div class="k s">Solution</div><p>81:1: SF 1.32. Knife drive: maxon EC&nbsp;60 flat + GP&nbsp;52&nbsp;C 12:1, SF 3.1, current limit against jams.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Knife-to-ledger gap over 1.2&nbsp;m: Cpk 0.4.</p></div><div><div class="k s">Solution</div><p>Straightened guard bar and set clips: Cpk 1.12.</p></div></div>
+<p>Frame (S355): ≤ 42.7&nbsp;MPa in a 3&nbsp;g bump; first lateral mode at the cutter bar ~96&nbsp;Hz against 5/10&nbsp;Hz knife excitation.</p>
+<div class="viewer rv" data-model="../assets/models/reaper.glb" data-up="z">
+  <div class="stage">
+    <span class="vtag"><span class="ev cad" title="rendered from the original CAD model">CAD</span></span>
+    <div class="start" style="background-image:url('../assets/img/poster/cad_reaper.jpg')"><button class="btn primary" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+      Open the 3D model · 117 KB</button></div>
+    <div class="load">loading the model…</div>
+    <div class="parts" aria-label="Parts"></div>
+    <span class="hint">drag: rotate · scroll/pinch: zoom · right-drag: pan</span>
+  </div>
+  <div class="bar">
+    <b style="font-size:.9rem">Crop reaper (126 parts, grouped)</b>
+    <label>Explode <input type="range" name="explode" min="0" max="100" value="0" disabled aria-label="Explode the assembly"></label>
+    <label>Section <input type="range" name="section" min="0" max="100" value="100" disabled aria-label="Section cut position"></label>
+    <button type="button" data-act="parts" aria-pressed="false">Parts</button>
+    <button type="button" data-act="rotate" aria-pressed="true">Auto-rotate</button>
+    <button type="button" data-act="reset">Reset</button>
+    <button type="button" data-act="fs">Fullscreen</button>
+  </div>
+</div>
+<figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_cr_000.png" alt="CR-000-A: general arrangement." width="2000" height="1414" loading="lazy" decoding="async"></div><figcaption>CR-000-A: general arrangement.</figcaption></figure>
+</div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="paddy-weeding-robot.html"><small>← Previous</small>IoT Wi-Fi weeding robot for paddy fields</a>
+        <a class="r" href="formula-chassis.html"><small>Next →</small>Formula-style space frame &amp; vehicle packaging</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

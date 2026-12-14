@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crash and CFD studies · Sourav Das</title>
+<meta name="description" content="Two course projects: a frontal-impact crash in ANSYS Explicit Dynamics and transient two-phase filling of a T-pipe in OpenFOAM.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/cae-studies.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crash and CFD studies · Sourav Das">
+<meta property="og:description" content="Two course projects: a frontal-impact crash in ANSYS Explicit Dynamics and transient two-phase filling of a T-pipe in OpenFOAM.">
+<meta property="og:url" content="https://das2905.github.io/projects/cae-studies.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/cae_cfd_cases.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / Crash simulation &amp; OpenFOAM CFD</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div>
+    <h1>Crash and CFD studies</h1>
+    <p class="sub">Two course projects: a frontal-impact crash in ANSYS Explicit Dynamics and transient two-phase filling of a T-pipe in OpenFOAM.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">M.Sc. coursework, FAU</div></div>
+      <div><div class="k">Context</div><div class="t">FAU Erlangen-Nürnberg</div></div>
+      <div><div class="k">My role</div><div class="t">Set-up, meshing, solving, post-processing</div></div>
+      <div><div class="k">Tools</div><div class="t">ANSYS Explicit Dynamics, OpenFOAM (interFoam), snappyHexMesh, ParaView</div></div>
+      <div><div class="k">Status</div><div class="t">Simulation</div></div>
+    </div>
+    <div class="cs-media rv"><img src="../assets/img/p/cae_cfd_cases.jpg" alt="Crash and CFD studies" width="1598" height="734"></div>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#crash">Frontal-impact crash simulation</a><a href="#cfd">Transient multiphase flow through a T-pipe</a></aside>
+    <div><div class="cs-sec" id="crash" data-spy><h2><span class="n">01</span>Frontal-impact crash simulation</h2>
+<p>Course project in ANSYS Explicit Dynamics: I prepared the geometry, positioned the body against the barrier, defined
+the initial velocity, supports, contact and a 0.01&nbsp;s analysis interval, meshed it and evaluated deformation, stress
+and strain.</p>
+<div class="kstats"><div class="kstat rv"><div class="v">1.589<small>GPa</small></div><div class="l">peak equivalent stress at 0.010&nbsp;s, in the front / front-wheel zone</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">0.229</div><div class="l">minimum element quality of the mesh</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/cae_crash.jpg" alt="Equivalent-stress contour at 0.010 s (ANSYS)." width="1600" height="752" loading="lazy" decoding="async"></div><figcaption>Equivalent-stress contour at 0.010 s (ANSYS).</figcaption></figure>
+</div><div class="cs-sec" id="cfd" data-spy><h2><span class="n">02</span>Transient multiphase flow through a T-pipe</h2>
+<p>OpenFOAM course project: four transient filling cases (water-air and oil-air at 1.2 and 2.2&nbsp;m/s) with interFoam (VOF).
+I cleaned the STL patch names, converted units, built a feature-refined snappyHexMesh (checkMesh OK: 56,454 cells,
+non-orthogonality 60.6°, skewness 2.70) and ran 1.0&nbsp;s with adaptive time stepping (maxCo 1).</p>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Case</th><th>Pressure at 0.45 s</th><th>Junction cleared</th></tr></thead><tbody><tr><td>Water / 1.2 m/s</td><td>23–24 kPa</td><td>1.0 s</td></tr><tr><td>Water / 2.2 m/s</td><td>79–81 kPa</td><td>0.3 s</td></tr><tr><td>Oil / 1.2 m/s</td><td>23.3–23.75 kPa</td><td>not by 1.0 s</td></tr><tr><td>Oil / 2.2 m/s</td><td>71.5–72.95 kPa</td><td>0.3 s</td></tr></tbody></table></div>
+<p>Higher inlet velocity cleared the junction air by 0.3&nbsp;s; every case kept an air pocket at the lower-right outlet.</p>
+<div class="figs"><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/cae_cfd_geom.jpg" alt="Geometry and named patches." width="1375" height="804" loading="lazy" decoding="async"></div><figcaption>Geometry and named patches.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/cae_cfd_mesh.jpg" alt="snappyHexMesh." width="724" height="343" loading="lazy" decoding="async"></div><figcaption>snappyHexMesh.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/cae_cfd_cases.jpg" alt="Phase fraction at t = 1.0 s, four cases." width="1598" height="734" loading="lazy" decoding="async"></div><figcaption>Phase fraction at t = 1.0 s, four cases.</figcaption></figure></div>
+</div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="formula-chassis.html"><small>← Previous</small>Formula-style space frame &amp; vehicle packaging</a>
+        <a class="r" href="go2-leader-follower.html"><small>Next →</small>Go2 leader–follower: sensor integration &amp; AprilTag mast</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>
