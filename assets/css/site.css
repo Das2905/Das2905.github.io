@@ -369,3 +369,57 @@ figcaption b { color: var(--text); font-weight: 600; }
 .rmatrix td { font-size: .88rem; vertical-align: top; }
 .rmatrix td small { display: block; color: var(--dim); font-size: .78rem; margin-top: 2px; }
 .rmatrix .ev { margin: 0 4px 4px 0; }
+
+/* ---------- recruiter facts, engineering summary, verification status, process ---------- */
+.creds { list-style: none; padding: 0; margin: 4px 0 26px; display: flex; flex-wrap: wrap; gap: 8px; }
+.creds li { font: 500 .8rem/1 var(--mono); color: #d9dde2; background: rgba(21, 24, 29, .72); border: 1px solid var(--line2); border-radius: 999px; padding: 8px 12px; backdrop-filter: blur(6px); }
+.esum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.esum > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.esum > div:first-child { border-left: 3px solid var(--accent); }
+.esum .k { font: 600 .72rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent2); margin-bottom: 8px; }
+.esum p { margin: 0; font-size: .93rem; line-height: 1.55; }
+@media (max-width: 760px) { .esum { grid-template-columns: 1fr; } }
+.stp { display: inline-block; font: 600 .7rem/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 5px 8px; border-radius: 6px; border: 1px solid; white-space: nowrap; }
+.stp.met { color: #3ecf8e; border-color: rgba(62, 207, 142, .45); background: rgba(62, 207, 142, .08); }
+.stp.notmet { color: #ff7a6b; border-color: rgba(255, 122, 107, .45); background: rgba(255, 122, 107, .08); }
+.stp.marginal { color: #f2b13a; border-color: rgba(242, 177, 58, .45); background: rgba(242, 177, 58, .08); }
+.stp.open { color: #a3a9b2; border-color: rgba(163, 169, 178, .4); background: rgba(163, 169, 178, .06); }
+.stp.measured { color: #6aa8ff; border-color: rgba(106, 168, 255, .45); background: rgba(106, 168, 255, .08); }
+.verif td { font-size: .88rem; vertical-align: top; }
+.verif td:first-child { font-weight: 600; min-width: 180px; }
+.verif td:nth-child(2) { color: var(--muted); }
+.stlegend { margin-top: 10px; font-size: .84rem; color: var(--muted); }
+.stlegend summary { cursor: pointer; }
+.stlegend .stp { margin: 6px 4px 0 12px; }
+.stlegend .stp:first-child { margin-left: 0; }
+.process { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; counter-reset: none; }
+.pstep { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 18px 16px; position: relative; }
+.pstep .no { font: 700 .8rem/1 var(--mono); color: var(--accent); margin-bottom: 10px; }
+.pstep h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.pstep p { font-size: .9rem; color: var(--muted); margin-bottom: 12px; }
+.pstep .dl, .pstep .pf, .skill .proof { font-size: .82rem; line-height: 1.5; }
+.pstep .dl { color: #cfd3d8; margin-bottom: 6px; }
+.pstep b, .skill .proof b { font: 600 .68rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-right: 6px; }
+.pstep .pf a { display: inline-block; margin-right: 10px; }
+.skill .proof { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line2); color: var(--muted); }
+
+/* ---------- print: a case study or the home page prints as a clean document ---------- */
+@media print {
+  :root { --bg: #fff; --bg2: #fff; --panel: #fff; --panel2: #f4f4f4; --line: #ccc; --line2: #bbb; --text: #111; --muted: #444; --dim: #666; }
+  body { background: #fff; color: #111; font-size: 11pt; }
+  .nav, .hero video, .hero .poster, .reel-tag, .scroll-cue, .viewer, video, .toc, .filters, .modal, nav.next, footer .cta, .menu-btn, .actions { display: none !important; }
+  .hero { min-height: 0; padding: 20px 0; }
+  .hero::after, .hero::before { display: none; }
+  .rv { opacity: 1 !important; transform: none !important; }
+  a { color: #111; text-decoration: underline; }
+  .cs-layout { display: block; }
+  figure, .esum > div, .ps, .kstat, .pstep, tr { break-inside: avoid; }
+  .cs-media, .cs-hero .muted, .cs-hero::before, .cs-hero::after { display: none !important; }
+  .cs-hero { background: none !important; padding-top: 10px; }
+  .cs-sec { padding-top: 14px; }
+  .tbl th, .tbl td { color: #111; }
+  .creds li { background: #fff; color: #111; }
+  p, li, td, th, figcaption, .esum p, .lead, .sub, .muted, .kstat .l, .ps p { color: #222 !important; }
+  h1, h2, h3, h4, b, strong, .kstat .v { color: #000 !important; }
+  .cs-meta { background: #fff !important; }
+}
