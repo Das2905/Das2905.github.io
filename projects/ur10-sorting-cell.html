@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UR10 vacuum sorting cell: ROS 2, MoveIt 2 and YOLO · Sourav Das</title>
+<meta name="description" content="A UR10 with my suction gripper sorts a bin of mixed parts: YOLO and depth find each grasp point, MoveIt 2 plans blended motions that keep the cup inside its holding limit, and overweight parts are left alone.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/ur10-sorting-cell.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UR10 vacuum sorting cell: ROS 2, MoveIt 2 and YOLO · Sourav Das">
+<meta property="og:description" content="A UR10 with my suction gripper sorts a bin of mixed parts: YOLO and depth find each grasp point, MoveIt 2 plans blended motions that keep the cup inside its holding limit, and overweight parts are left alone.">
+<meta property="og:url" content="https://das2905.github.io/projects/ur10-sorting-cell.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/poster/ur10_cell_sim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / UR10 sorting cell: MoveIt 2, YOLO &amp; holding limits</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div>
+    <h1>UR10 vacuum sorting cell: ROS 2, MoveIt 2 and YOLO</h1>
+    <p class="sub">A UR10 with my suction gripper sorts a bin of mixed parts: YOLO and depth find each grasp point, MoveIt 2 plans blended motions that keep the cup inside its holding limit, and overweight parts are left alone.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/vacuum-sorting-cell" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: vacuum-sorting-cell</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">12/2026</div></div>
+      <div><div class="k">Context</div><div class="t">Personal project</div></div>
+      <div><div class="k">My role</div><div class="t">ROS 2 system, perception, motion, task logic, evaluation</div></div>
+      <div><div class="k">Tools</div><div class="t">ROS 2 Jazzy, MoveIt 2 (OMPL, Pilz), ros2_control, Gazebo Harmonic, YOLO11n, OpenCV</div></div>
+      <div><div class="k">Status</div><div class="t">Simulation</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/ur10_cell_sim.jpg" src="../assets/video/ur10_cell_sim.mp4" aria-label="UR10 vacuum sorting cell: MoveIt 2 + YOLO"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> &nbsp;<b>UR10 vacuum sorting cell: MoveIt 2 + YOLO</b> · 1:44. Gazebo + MoveIt 2. YOLO finds the parts, the suction state machine seals, test-lifts and places them; the steel block over the payload limit is left in the bin.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#architecture">System architecture</a><a href="#perception">Perception: parts and grasp points</a><a href="#sequence">The sorting sequence and its safety checks</a><a href="#motion">Motion planning under a holding limit</a><a href="#results">Evaluation</a><a href="#future">Limitations and next steps</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>A UR10 empties a bin of mixed objects (boxes, cans, bottles, fruit and a steel block) into one bin per class. A
+wrist RGB-D camera and a custom-trained YOLO model find each part and its grasp point; a single suction cup on a rotary
+stage picks it. Every motion with a part on the cup stays inside the cup's holding limit, and parts too heavy for the
+cup are recognised and left alone.</p>
+<p>The arm, the gripper and their numbers come from my own CAD model and from my <a href="ur10-suction-gripper.html">suction
+gripper design study</a>; this page is the robot system around it.</p>
+<div class="kstats"><div class="kstat rv"><div class="v">110 / 110</div><div class="l">picks placed at the first attempt; class correct at the pick 100&nbsp;%</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">10 / 10</div><div class="l">layouts fully correct; the 2.4&nbsp;kg steel block left in the bin every time</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">0.8<small>mm</small></div><div class="l">median grasp-point error (p95 1.8&nbsp;mm)</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">16.6<small>s</small></div><div class="l">median pick-and-place cycle; a full bin in 197&nbsp;s</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+</div><div class="cs-sec" id="architecture" data-spy><h2><span class="n">02</span>System architecture</h2>
+<figure class="pipe rv" role="group" aria-label="System architecture"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><div class="row"><div class="pst"><div class="h">Robot from CAD</div><ul><li>STEP assembly, 118 solids → URDF</li><li>joints within 1&nbsp;mm of the UR10 kinematics</li><li>cup face 289.11&nbsp;mm below the flange</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst"><div class="h">Sensing</div><ul><li>wrist RGB + depth camera</li><li>contact sensor on the cup</li><li>joint states</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Perception</div><ul><li>YOLO11n (ONNX, OpenCV)</li><li>depth → grasp point, normal, yaw</li><li>mass estimate per part</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Task + motion</div><ul><li>sorting state machine</li><li>MoveIt&nbsp;2: OMPL + Pilz</li><li>acceleration-limited C2 trajectories</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Execution</div><ul><li>ros2_control arm + gripper controllers</li><li>suction node: pump, seal, vent</li><li>Gazebo Harmonic</li></ul></div></div><figcaption>Orange blocks are my code. ROS&nbsp;2 Jazzy, MoveIt&nbsp;2, ros2_control and Gazebo Harmonic come from one project-local environment.</figcaption></figure>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Node</th><th>Job</th><th>Interface</th></tr></thead><tbody><tr><td><code>sorter</code> (task/sorter.py)</td><td>look, choose, weight check, close-up, pick, carry, place, recovery, final check</td><td><code>/sorter/status</code>; calls perception, suction and MoveIt</td></tr><tr><td><code>perception</code> (detector_node.py)</td><td>YOLO + depth → classes, grasp points, normals, yaw, seal check</td><td>srv <code>/perception/detect</code>, <code>/perception/detections</code>, debug image</td></tr><tr><td><code>suction</code> (suction_node.py)</td><td>pump-down, seal check, holding force, simulated payload reading, vent</td><td>srv <code>/suction/set</code>, <code>/suction/state</code>, vacuum, payload</td></tr><tr><td><code>move_group</code> (MoveIt&nbsp;2)</td><td>planning, planning scene, state validity</td><td><code>/move_action</code>, <code>/execute_trajectory</code>, <code>/apply_planning_scene</code></td></tr><tr><td><code>arm_controller</code>, <code>gripper_controller</code></td><td>ros2_control in Gazebo</td><td><code>/joint_states</code></td></tr></tbody></table></div>
+</div><div class="cs-sec" id="perception" data-spy><h2><span class="n">03</span>Perception: parts and grasp points</h2>
+<p>From a look pose that keeps the gripper out of the picture, the robot first <b>scans the whole bin</b>: every part
+is listed with its class and estimated mass before anything is touched. YOLO11n finds the parts; the depth image turns
+each box into a grasp point, a surface normal and a yaw. A <b>close-up</b> over the chosen part refines the grasp point
+to under a millimetre.</p>
+<p>The detector was trained on 205 Gazebo images, <b>auto-labelled</b> from the simulator with a depth visibility test
+(a part hidden behind another gets no label).</p>
+<div class="tblw rv"><table class="tbl"><thead><tr><th></th><th>box</th><th>can</th><th>bottle</th><th>fruit</th><th>steel</th><th>all</th></tr></thead><tbody><tr><td>mAP50 (validation)</td><td class="num">1.00</td><td class="num">0.98</td><td class="num">1.00</td><td class="num">1.00</td><td class="num">0.95</td><td class="num"><b>0.986</b></td></tr></tbody></table></div>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/ur10_detection.jpg" alt="Wrist camera (top right) running YOLO live: classes, the grasp point found in depth for every part, the next pick and the part too heavy to touch." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Wrist camera (top right) running YOLO live: classes, the grasp point found in depth for every part, the next pick and the part too heavy to touch.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/ur10_steel_flagged.jpg" alt="Weight check before the first pick: the steel block (camera estimate ≈ 3 kg, configured 2.4 kg) is over the 0.89 kg limit and stays in the bin." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Weight check before the first pick: the steel block (camera estimate ≈ 3 kg, configured 2.4 kg) is over the 0.89 kg limit and stays in the bin.</figcaption></figure></div>
+</div><div class="cs-sec" id="sequence" data-spy><h2><span class="n">04</span>The sorting sequence and its safety checks</h2>
+<div class="chain rv"><span class="st"><b>1</b>scan the bin</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>2</b>choose a part</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>3</b>vision weight check</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>4</b>close-up look</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>5</b>approach + seal</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>6</b>5 mm test lift</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>7</b>blended carry</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>8</b>lower to 8 mm, vent</span><i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span class="st"><b>9</b>check, next part</span></div>
+<div class="cols">
+<div class="box"><h4>Weight check 1: vision</h4><p>Mass ≈ class density × measured volume. Anything over <b>0.89&nbsp;kg</b> (the 31.8&nbsp;N holding force with safety factor 2.5) is never touched.</p></div>
+<div class="box"><h4>Weight check 2: test lift</h4><p>After the seal, a 5&nbsp;mm lift checks the payload reading against the limit. With the vision check switched off, this one catches the steel block and puts it back down.</p></div>
+<div class="box"><h4>Suction model</h4><p>Pump-down to 56.3&nbsp;kPa abs in 0.4&nbsp;s; seals only if the contact sensor reports a part and its weight is under the holding force. In Gazebo the grip is a joint added at run time.</p></div>
+<div class="box"><h4>Place</h4><p>The part is lowered to 8&nbsp;mm above the bin floor and vented only once it is supported; the rotary stage lines its long side up with the bin.</p></div>
+</div>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/ur10_carry.jpg" alt="Carry: vacuum confirmed (56.3 kPa abs), payload checked during the test lift, cup acceleration under both limits (bottom)." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Carry: vacuum confirmed (56.3 kPa abs), payload checked during the test lift, cup acceleration under both limits (bottom).</figcaption></figure>
+</div><div class="cs-sec" id="motion" data-spy><h2><span class="n">05</span>Motion planning under a holding limit</h2>
+<p>MoveIt&nbsp;2 plans with <b>OMPL</b> between bins and with <b>Pilz</b> straight lines onto and off the part, with the
+detected parts and the held part in the planning scene. Each sequence (approach, carry, return) is planned first and
+runs as <b>one blended motion</b>, corners rounded the way an industrial controller does it and collision-checked, so
+the arm stops only to take a picture, seal, weigh and vent.</p>
+<p>The gripper study allows <b>1&nbsp;m/s² sideways and 2&nbsp;m/s² vertical</b> with a part on the cup. Each trajectory
+becomes one C2 spline; the cup acceleration is computed every 10&nbsp;ms from the forward kinematics and the trajectory is
+stretched in time until it stays within the limits. The controller's own state is recorded as a cross-check.</p>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>MoveIt's time-parameterised waypoints had inconsistent velocities and accelerations; the controller's interpolation between them rippled the cup acceleration by ±2&nbsp;m/s², twice the sideways limit.</p></div><div><div class="k s">Solution</div><p>The motion client fits one C2 cubic spline through the path, which the controller reproduces exactly, and checks the limit on that spline.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>The arm stood still while the next move was planned: 23.3&nbsp;s per cycle, 40&nbsp;% of it standing.</p></div><div><div class="k s">Solution</div><p>Plan the next sequence while the current one runs, and run each sequence as one blended motion: <b>16.6&nbsp;s</b> per cycle, about 20&nbsp;% standing.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Inverse kinematics seeded from a folded pose converged to a self-colliding arm for picks near the base.</p></div><div><div class="k s">Solution</div><p>Try several seeds and keep the first collision-free solution; tool-down IK of my own for every grasp.</p></div></div>
+<div class="kstats"><div class="kstat rv"><div class="v">≤ 0.98<small>m/s²</small></div><div class="l">sideways cup acceleration with a part (limit 1.0)</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">≤ 0.76<small>m/s²</small></div><div class="l">vertical cup acceleration with a part (limit 2.0)</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">2.2<small>mm</small></div><div class="l">median placement error; long side within 0.8° of the bin axis</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+</div><div class="cs-sec" id="results" data-spy><h2><span class="n">06</span>Evaluation</h2>
+<p>The cell's own layout and 9 random ones, 12 objects each, scored against Gazebo's ground truth with camera-based
+grasp detection; the simulated payload sensor uses the object masses with 2&nbsp;% Gaussian noise.</p>
+<div class="tblw rv"><table class="tbl"><thead><tr><th></th><th>Result (Sim)</th></tr></thead><tbody><tr><td>Sorting</td><td><b>110 objects sorted, 10 overweight objects correctly rejected</b>; 10 of 10 layouts fully correct</td></tr><tr><td>Picks</td><td>110 of 110 placed at the first attempt</td></tr><tr><td>Grasp point</td><td>0.8 mm median (p95 1.8 mm) from the close-up view</td></tr><tr><td>Placement</td><td>2.2 mm median from the chosen slot</td></tr><tr><td>Holding limit</td><td>≤ 0.98 m/s² sideways, ≤ 0.76 m/s² vertical</td></tr><tr><td>Cycle time</td><td>16.6 s median; a full bin in 197 s</td></tr></tbody></table></div>
+<figure class="rv"><div class="fm white"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/dwg/ur10_dashboard.png" alt="Evaluation dashboard: accuracy, first-attempt picks, phase times, grasp and placement error histograms, cup acceleration per pick against the holding limit." width="1760" height="1144" loading="lazy" decoding="async"></div><figcaption>Evaluation dashboard: accuracy, first-attempt picks, phase times, grasp and placement error histograms, cup acceleration per pick against the holding limit.</figcaption></figure>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/ur10_sorted.jpg" alt="Done: parts sorted with their long sides along the bins; the steel block stays in the source bin." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Done: parts sorted with their long sides along the bins; the steel block stays in the source bin.</figcaption></figure>
+</div><div class="cs-sec" id="future" data-spy><h2><span class="n">07</span>Limitations and next steps</h2>
+<ul>
+<li>The hall's guarding and the walking workers are scenery: the robot does not slow for a person. A real cobot cell would use the laser scanner's zones.</li>
+<li>The suction model checks static weight when attaching and then holds the part rigidly: slip, swing and dynamic loss of grip are outside the model, so real holding needs a physical test.</li>
+<li>Objects lie in one layer; overlapping piles are not handled. A heavy part is left in the bin; a real cell would need a reject station or a second gripper.</li>
+<li>Cycle time is set by the holding limit and the two camera views; taking the next overview picture during the carry would shorten it.</li>
+</ul></div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="ur10-suction-gripper.html"><small>← Previous</small>UR10 compliant suction gripper &amp; sorting cell</a>
+        <a class="r" href="hospital-bed-navigation.html"><small>Next →</small>Autonomous hospital bed: ROS 2 navigation &amp; safety</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

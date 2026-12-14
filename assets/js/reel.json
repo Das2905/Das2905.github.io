@@ -1,0 +1,74 @@
+[
+ {
+  "t": 0.0,
+  "label": "Unitree Go2 leader: live SLAM map + real robot",
+  "kind": "Real",
+  "project": "go2-leader-follower"
+ },
+ {
+  "t": 3.4,
+  "label": "AconityMINI powder unit, rev. B exploded",
+  "kind": "CAD",
+  "project": "powder-unit"
+ },
+ {
+  "t": 6.8,
+  "label": "Unitree G1 with my gripper: defect inspection",
+  "kind": "Sim",
+  "project": "g1-humanoid-autonomy"
+ },
+ {
+  "t": 10.2,
+  "label": "G1 parallel gripper: lead screw, MGN9 guide, camera",
+  "kind": "CAD",
+  "project": "humanoid-gripper"
+ },
+ {
+  "t": 13.6,
+  "label": "UR10 vacuum sorting cell, MoveIt 2 + YOLO",
+  "kind": "Sim",
+  "project": "ur10-sorting-cell"
+ },
+ {
+  "t": 17.0,
+  "label": "Autonomous spraying drone, PX4 + ROS 2 + YOLO",
+  "kind": "Sim",
+  "project": "spraying-drone-autonomy"
+ },
+ {
+  "t": 20.4,
+  "label": "HexaDrop airframe, 264 solids",
+  "kind": "CAD",
+  "project": "hexadrop"
+ },
+ {
+  "t": 23.8,
+  "label": "Autonomous hospital bed: patient transport",
+  "kind": "Sim",
+  "project": "hospital-bed-navigation"
+ },
+ {
+  "t": 27.2,
+  "label": "Go2 leads the bed: AprilTag convoy",
+  "kind": "Sim",
+  "project": "go2-convoy"
+ },
+ {
+  "t": 30.6,
+  "label": "Paddy weeding robot pulls weeds",
+  "kind": "Sim",
+  "project": "paddy-weeding-robot"
+ },
+ {
+  "t": 34.0,
+  "label": "Formula-style car, 18 subsystems",
+  "kind": "CAD",
+  "project": "formula-chassis"
+ },
+ {
+  "t": 37.4,
+  "label": "Motorised crop reaper",
+  "kind": "CAD",
+  "project": "crop-reaper"
+ }
+]

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Go2 + hospital bed AprilTag convoy · Sourav Das</title>
+<meta name="description" content="My thesis leader-follower idea in a hospital: a Go2 maps the floor and leads an autonomous bed that follows the tag on its back by camera only.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/go2-convoy.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Go2 + hospital bed AprilTag convoy · Sourav Das">
+<meta property="og:description" content="My thesis leader-follower idea in a hospital: a Go2 maps the floor and leads an autonomous bed that follows the tag on its back by camera only.">
+<meta property="og:url" content="https://das2905.github.io/projects/go2-convoy.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/convoy_patient_pass.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / Go2 leads a hospital bed: AprilTag convoy</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><span class="ev calc" title="hand or scripted calculation">Calc</span></div>
+    <h1>Go2 + hospital bed AprilTag convoy</h1>
+    <p class="sub">My thesis leader-follower idea in a hospital: a Go2 maps the floor and leads an autonomous bed that follows the tag on its back by camera only.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/go2-hospital-convoy" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: go2-hospital-convoy</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">12/2026</div></div>
+      <div><div class="k">Context</div><div class="t">Personal project</div></div>
+      <div><div class="k">My role</div><div class="t">ROS 2 system, SLAM, follower control, convoy pacer</div></div>
+      <div><div class="k">Tools</div><div class="t">ROS 2 Jazzy, Nav2, SLAM Toolbox, KISS-ICP, Gazebo Harmonic, AprilTag, YOLOv8n</div></div>
+      <div><div class="k">Status</div><div class="t">Simulation</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/convoy_gazebo_rviz.jpg" src="../assets/video/convoy_gazebo_rviz.mp4" aria-label="Convoy in Gazebo with RViz"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> &nbsp;<b>Convoy in Gazebo with RViz</b> · 2:25. Gazebo world and RViz side by side: the Go2&#x27;s SLAM map, LiDAR, costmaps and Nav2 path.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Overview</a><a href="#realsim">Real hardware vs this simulation</a><a href="#architecture">System architecture</a><a href="#results">Results (simulation)</a><a href="#map">Mapping and calibration</a><a href="#decisions">Design decisions, and why</a><a href="#demo">Gazebo and RViz</a><a href="#future">Limitations and next steps</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Overview</h2>
+<p>The leader-follower idea from my thesis, moved into a hospital: a Unitree Go2 maps the floor with SLAM Toolbox and
+leads an autonomous bed, which follows the AprilTag on the Go2's back by camera only. Everything runs in Gazebo with
+ROS&nbsp;2 and Nav2; no thesis data is used. The robots share no link: the bed sees only the tag, and the Go2 sees only
+the bed in its LiDAR.</p>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><video controls muted playsinline preload="none" poster="../assets/img/poster/convoy_sim.jpg" src="../assets/video/convoy_sim.mp4" aria-label="Go2 leads the hospital bed: AprilTag convoy"></video></div><figcaption><b>Go2 leads the hospital bed: AprilTag convoy</b> · 1:14. The bed follows the tag on the Go2's back by camera only, through corridors with people and equipment.</figcaption></figure>
+</div><div class="cs-sec" id="realsim" data-spy><h2><span class="n">02</span>Real hardware vs this simulation</h2>
+<div class="tblw rv"><table class="tbl"><thead><tr><th></th><th>Real hardware: my master's thesis</th><th>This project: simulation</th></tr></thead><tbody><tr><td>Leader</td><td>physical Unitree Go2 EDU with Hesai XT16, RealSense D435i, Jetson Orin NX</td><td>simulated Go2 (Unitree's model) with simulated XT16 and D435i</td></tr><tr><td>Follower</td><td>physical NVIDIA JetBot with one camera</td><td>simulated autonomous hospital bed with one camera and a LiDAR guard</td></tr><tr><td>Where</td><td>an office, A to B around obstacles</td><td>a hospital imaging department in Gazebo, from my CAD</td></tr><tr><td>Software</td><td>ROS 2 Foxy (Go2) and Humble (Jetson)</td><td>ROS 2 Jazzy; the Go2 nodes adapted from my thesis code</td></tr><tr><td>Evidence</td><td><span class="ev real" title="physically built hardware or footage of the real robot">Real</span></td><td><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev calc" title="hand or scripted calculation">Calc</span></td></tr></tbody></table></div>
+</div><div class="cs-sec" id="architecture" data-spy><h2><span class="n">03</span>System architecture</h2>
+<figure class="pipe rv" role="group" aria-label="Leader architecture"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><div class="row"><div class="pst"><div class="h">Go2 sensing</div><ul><li>XT16 LiDAR (3D cloud)</li><li>D435i colour + depth</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Go2 localisation</div><ul><li>KISS-ICP with leg-odometry prior</li><li>SLAM Toolbox localisation</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Go2 decisions</div><ul><li>Nav2: NavFn + RPP at 0.30 m/s</li><li>YOLOv8n people → wait 5 s, replan</li><li>convoy pacer: waits for the bed</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Go2 motion</div><ul><li>cmd_vel → simulated Sport API</li><li>junctions walked as 4 m arcs</li></ul></div></div><figcaption>Leader: the thesis stack, set up for long hospital corridors.</figcaption></figure>
+<figure class="pipe rv" role="group" aria-label="Follower architecture"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><div class="row"><div class="pst"><div class="h">Bed camera</div><ul><li>foot-end camera, f 476.6 px</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Tag</div><ul><li>AprilTag 36h11: size √area + image offset</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Follower law</div><ul><li>speed from size (44 px set point)</li><li>steering from offset, deadbands</li><li>search turn after a loss</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Guard</div><ul><li>LiDAR stop within 0.45 m of the bumper</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst"><div class="h">Bed drive</div><ul><li>2.14 m, 160 kg bed, differential drive</li></ul></div></div><figcaption>Follower: camera only for the following; the LiDAR only guards.</figcaption></figure>
+</div><div class="cs-sec" id="results" data-spy><h2><span class="n">04</span>Results (simulation)</h2>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Run</th><th>Route</th><th>Legs</th><th>Tag detection</th><th>Closest gap tag–bumper</th><th>Closest person</th></tr></thead><tbody><tr><td>ct_mri_clean</td><td>store → CT → MRI, no traffic</td><td>4 / 4</td><td>98.7 %</td><td>0.81 m</td><td>–</td></tr><tr><td>ct_mri_traffic</td><td>same, with doctor, nurse, patient, wheelchair, parked bed</td><td>4 / 4</td><td>99.7 %</td><td>0.54 m</td><td>1.13 m</td></tr><tr><td>ward_36</td><td>store → two 90° junctions → ward 36, traffic</td><td>5 / 5</td><td>99.0 %</td><td>0.78 m</td><td>1.58 m</td></tr><tr><td>ward_36_side</td><td>same, mast with three tags</td><td>5 / 5</td><td><b>100 %</b></td><td>0.65 m</td><td>1.42 m</td></tr></tbody></table></div>
+<p>In the traffic run a nurse stepped into the Go2's path: YOLO saw her, the Go2 stopped, waited 5&nbsp;s and replanned
+around her, twice. The two longer tag losses (2.2 and 2.3&nbsp;s) came in the sharp turn out of the bed store, the same
+line-of-sight limit as in the thesis; the side tags of the three-tag mast removed them.</p>
+<div class="figs"><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/convoy_person_stop.jpg" alt="The Go2 stops for a person and replans." width="1600" height="900" loading="lazy" decoding="async"></div><figcaption>The Go2 stops for a person and replans.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/convoy_patient_pass.jpg" alt="Passing a patient in the corridor." width="1600" height="900" loading="lazy" decoding="async"></div><figcaption>Passing a patient in the corridor.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/convoy_store_exit.jpg" alt="Leaving the bed store: the hardest turn for the follower." width="1600" height="900" loading="lazy" decoding="async"></div><figcaption>Leaving the bed store: the hardest turn for the follower.</figcaption></figure></div>
+</div><div class="cs-sec" id="map" data-spy><h2><span class="n">05</span>Mapping and calibration</h2>
+<p>The simulated operator walks the Go2 through every corridor and room while SLAM Toolbox maps. The final map has walls
+<b>4.1&nbsp;cm</b> from the CAD on average with 1.9&nbsp;% of the inside unknown. The first two maps were wrong by up to 0.5&nbsp;m
+because the 2D scan was capped at 10&nbsp;m.</p>
+<figure class="rv"><div class="fm white"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/dwg/convoy_map_before_after.png" alt="Three SLAM maps: corridors only, every room with a 10 m scan cap, every room with the full-range scan." width="2000" height="628" loading="lazy" decoding="async"></div><figcaption>Three SLAM maps: corridors only, every room with a 10 m scan cap, every room with the full-range scan.</figcaption></figure>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Distance</th><th>0.72 m</th><th>1.00 m</th><th>1.30 m</th><th>2.10 m</th><th>3.00 m</th><th>5.00 m</th></tr></thead><tbody><tr><td>Tag size, Calc (f 476.6 px, 120 mm tag)</td><td>79 px</td><td>57.2 px</td><td>44.0 px</td><td>27.2 px</td><td>19.1 px</td><td>11.4 px</td></tr><tr><td>Tag size, Sim</td><td>–</td><td>56.8 px</td><td>43.6 px</td><td>26.7 px</td><td>18.8 px</td><td>12.0 px</td></tr></tbody></table></div>
+<p>So the follower's 44&nbsp;px set point means 1.30&nbsp;m from camera to tag; detection was 100&nbsp;% from 0.6 to 5&nbsp;m.</p>
+</div><div class="cs-sec" id="decisions" data-spy><h2><span class="n">06</span>Design decisions, and why</h2>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>A leader that walks its route whatever the follower does leaves a follower that has lost the tag behind.</p></div><div><div class="k s">Solution</div><p><b>Convoy pacer:</b> the Go2 finds the bed in its own LiDAR cloud behind it, slows beyond 1.9&nbsp;m, stops beyond 3.1&nbsp;m and raises an alarm after 30&nbsp;s. It never walks away from a patient's bed.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>A tag follower cuts every corner: when the Go2 crossed a junction diagonally the bed hit the wall corner; when it turned on the spot the tag turned away and the bed never found it again.</p></div><div><div class="k s">Solution</div><p><b>Corners as arcs:</b> the Go2 walks each junction as one 4&nbsp;m radius arc, so a follower 2.6&nbsp;m behind settles on a 3.0&nbsp;m radius, about 1&nbsp;m clear of the corner (Calc).</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>A 55&nbsp;m corridor gives LiDAR odometry nothing along its length: on a 21.4&nbsp;m walk KISS-ICP came out 61&nbsp;% short.</p></div><div><div class="k s">Solution</div><p>Floor and ceiling removed from the cloud (21&nbsp;% short), then leg odometry as the motion prior: <b>1.7&nbsp;%</b> (Sim).</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Matches snapped 2.6&nbsp;m along the self-similar corridors, and rebuilding a hospital-sized map stalled scan processing until Nav2 aborted goals.</p></div><div><div class="k s">Solution</div><p>SLAM Toolbox with a 3&nbsp;m loop-search window, the scan made from the whole LiDAR cloud (60&nbsp;m for mapping, 25&nbsp;m for localisation), and Nav2's map served from the saved file during navigation. Nav2 starts only after auto-localisation, because costmaps that start before it never publish.</p></div></div>
+</div><div class="cs-sec" id="demo" data-spy><h2><span class="n">07</span>Gazebo and RViz</h2>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><video controls muted playsinline preload="none" poster="../assets/img/poster/convoy_gazebo_rviz.jpg" src="../assets/video/convoy_gazebo_rviz.mp4" aria-label="Convoy in Gazebo with RViz"></video></div><figcaption><b>Convoy in Gazebo with RViz</b> · 2:25. Gazebo world and RViz side by side: the Go2's SLAM map, LiDAR, costmaps and Nav2 path.</figcaption></figure>
+</div><div class="cs-sec" id="future" data-spy><h2><span class="n">08</span>Limitations and next steps</h2>
+<ul>
+<li>Simulation only: the convoy has not run on real robots. My real-hardware work with a Go2 leading a JetBot is the <a href="go2-leader-follower.html">thesis</a>.</li>
+<li>The proportional follower needs an error to make speed, so the bed settles at about 37&nbsp;px (1.5&nbsp;m tag to bumper) instead of 44&nbsp;px; an integral term, or a leader-speed estimate from the tag's change in size, would close the gap.</li>
+<li>Sharp turns still cost the tag for up to 2.3&nbsp;s; the arc fix lives in the mission's waypoints and belongs in the planner.</li>
+<li>Guarding looks forward only, and the scripted people do not react to the robots.</li>
+<li>Legs and sensors are idealised: no foot slip, no depth-camera noise, no LiDAR motion distortion.</li>
+</ul></div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="hospital-bed.html"><small>← Previous</small>Autonomous hospital bed: drive, lift &amp; chassis</a>
+        <a class="r" href="spraying-drone-autonomy.html"><small>Next →</small>Autonomous spraying drone: PX4 + ROS 2 + YOLO</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

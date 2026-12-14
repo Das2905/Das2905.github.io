@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IoT Wi-Fi weeding robot for paddy fields · Sourav Das</title>
+<meta name="description" content="A four-wheel robot with a four-link arm that pulls weeds between rice plants, controlled from a phone. Built and field-tested 2020–21; re-engineered and simulated in 2026.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/paddy-weeding-robot.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IoT Wi-Fi weeding robot for paddy fields · Sourav Das">
+<meta property="og:description" content="A four-wheel robot with a four-link arm that pulls weeds between rice plants, controlled from a phone. Built and field-tested 2020–21; re-engineered and simulated in 2026.">
+<meta property="og:url" content="https://das2905.github.io/projects/paddy-weeding-robot.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/paddy_cad.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="../assets/js/viewer.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / IoT Wi-Fi weeding robot for paddy fields</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span><span class="ev calc" title="hand or scripted calculation">Calc</span><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div>
+    <h1>IoT Wi-Fi weeding robot for paddy fields</h1>
+    <p class="sub">A four-wheel robot with a four-link arm that pulls weeds between rice plants, controlled from a phone. Built and field-tested 2020–21; re-engineered and simulated in 2026.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/paddy-weeding-robot" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: paddy-weeding-robot</a><a class="btn small" href="../assets/docs/reports/02_rice_weeding_robot.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg> Report 02: weeding robot</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">11/2020 – 04/2021 · 2026</div></div>
+      <div><div class="k">Context</div><div class="t">B.Tech. team project (team lead, 4 people) · personal follow-up</div></div>
+      <div><div class="k">My role</div><div class="t">Team lead: mechanical design, firmware, testing</div></div>
+      <div><div class="k">Tools</div><div class="t">SolidWorks, Arduino, ESP, 3D printing; 2026: ESP32 C++17 firmware, Gazebo, YOLO11n, web app</div></div>
+      <div><div class="k">Status</div><div class="t">Built and field-tested · 2026 simulation</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/paddy_row_sim.jpg" src="../assets/video/paddy_row_sim.mp4" aria-label="Weeding robot clears a rice row"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> &nbsp;<b>Weeding robot clears a rice row</b> · 1:05. The robot drives the row, the detector finds weeds between the rice plants and the arm pulls them into the basket.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#prototype">Prototype (2020–21)</a><a href="#analysis">Engineering re-check (2026)</a><a href="#sim">Weeding in simulation (2026)</a><a href="#firmware">Firmware, phone app and control (2026)</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>Weeding flooded paddy fields by hand is slow, back-breaking work. With a team of four, which I led, I designed a
+robot that drives between the rice rows and pulls weeds with an arm, controlled from a phone over Wi-Fi. We built it
+from 3D-printed parts and tested it in the field. In 2026 I re-engineered the design and simulated the full weeding task.</p>
+<figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><video muted loop playsinline data-autoplay preload="none" controls poster="../assets/img/poster/cad_weeding_robot.jpg" src="../assets/video/cad_weeding_robot.mp4" aria-label="Paddy weeding robot: exploded"></video></div><figcaption><b>Paddy weeding robot: exploded</b> · 0:14. 88-part SolidWorks model: lugged wheels, chassis, electronics box, camera mast and the four-link arm.</figcaption></figure>
+</div><div class="cs-sec" id="prototype" data-spy><h2><span class="n">02</span>Prototype (2020–21)</h2>
+<ul>
+<li>Four-link weeding arm on a turret and a four-wheel chassis with 10-lug wheels for mud traction, designed in SolidWorks (88 parts, 1002 × 570 × 580&nbsp;mm).</li>
+<li>Low-cost 3D-printed wheels, gears, joints and mounts.</li>
+<li>Arduino/ESP firmware for drive, arm and Wi-Fi phone control: PID motor control, forward and inverse kinematics.</li>
+<li><b>87&nbsp;% weed detection</b> by the app in the field test, with the arm pulling weeds on operator command.</li>
+</ul>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><img src="../assets/img/p/paddy_cad.jpg" alt="Weeding robot CAD (SolidWorks)." width="1600" height="736" loading="lazy" decoding="async"></div><figcaption>Weeding robot CAD (SolidWorks).</figcaption></figure><figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_rw_000.png" alt="RW-000-A: general arrangement with parts list." width="2000" height="1414" loading="lazy" decoding="async"></div><figcaption>RW-000-A: general arrangement with parts list.</figcaption></figure></div>
+</div><div class="cs-sec" id="analysis" data-spy><h2><span class="n">03</span>Engineering re-check (2026)</h2>
+<div class="kstats"><div class="kstat rv"><div class="v">16.9<small>kg</small></div><div class="l">robot mass from the CAD + datasheet servos and motors</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">140<small>N</small></div><div class="l">downward pull at the gripper before tipping: 9× the 15&nbsp;N design pull</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">6.4<small>N·m</small></div><div class="l">shoulder torque at 15&nbsp;N pull: DS51150 at 39&nbsp;% of stall</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">3<small>% slip</small></div><div class="l">lugged wheels reach the 18&nbsp;N needed; smooth tyres max 14&nbsp;N</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Pin joints (12&nbsp;mm pins in 14.8&nbsp;mm bores, 3.2&nbsp;mm axial gap) let the gripper tip wobble ±22.1&nbsp;mm.</p></div><div><div class="k s">Solution</div><p>Two SKF 61801 bearings per joint with shim and wave washer: tip error <b>0.19&nbsp;mm</b>, axial stack Cpk 1.58.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>The gearmotor shaft carries the wheel: Goodman safety only 1.76.</p></div><div><div class="k s">Solution</div><p>A support bearing (SKF 6001) takes the wheel load off the gearbox.</p></div></div>
+<figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_rw_120.png" alt="RW-120-B: arm link 2 with bearing seats." width="1818" height="1286" loading="lazy" decoding="async"></div><figcaption>RW-120-B: arm link 2 with bearing seats.</figcaption></figure>
+<div class="viewer rv" data-model="../assets/models/weeding_robot.glb" data-up="z">
+  <div class="stage">
+    <span class="vtag"><span class="ev cad" title="rendered from the original CAD model">CAD</span></span>
+    <div class="start" style="background-image:url('../assets/img/poster/cad_weeding_robot.jpg')"><button class="btn primary" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+      Open the 3D model · 205 KB</button></div>
+    <div class="load">loading the model…</div>
+    <div class="parts" aria-label="Parts"></div>
+    <span class="hint">drag: rotate · scroll/pinch: zoom · right-drag: pan</span>
+  </div>
+  <div class="bar">
+    <b style="font-size:.9rem">Paddy weeding robot (88 parts, grouped)</b>
+    <label>Explode <input type="range" name="explode" min="0" max="100" value="0" disabled aria-label="Explode the assembly"></label>
+    <label>Section <input type="range" name="section" min="0" max="100" value="100" disabled aria-label="Section cut position"></label>
+    <button type="button" data-act="parts" aria-pressed="false">Parts</button>
+    <button type="button" data-act="rotate" aria-pressed="true">Auto-rotate</button>
+    <button type="button" data-act="reset">Reset</button>
+    <button type="button" data-act="fs">Fullscreen</button>
+  </div>
+</div>
+</div><div class="cs-sec" id="sim" data-spy><h2><span class="n">04</span>Weeding in simulation (2026)</h2>
+<p>A detector trained on 1,489 simulated images from 10 random fields and validated on 2 unseen fields; the app's in-browser
+detector gives the same boxes as the Python one. Then the robot weeds three unseen fields in auto mode at 0.15&nbsp;m/s.</p>
+<div class="tblw rv"><table class="tbl"><thead><tr><th></th><th>YOLO detector (as in the app)</th><th>oracle boxes (for comparison)</th></tr></thead><tbody><tr><td>weeds in the work strip</td><td>42</td><td>42</td></tr><tr><td>removed (pulled, in the basket)</td><td><b>40 (95.2 %)</b></td><td>42 (100 %)</td></tr><tr><td>rice plants hit</td><td><b>0</b></td><td>0</td></tr><tr><td>grasp offset from the stem, median per run</td><td>2.9–3.4 mm</td><td>0.7–0.8 mm</td></tr><tr><td>time / energy per removed weed</td><td>16.4 s / 0.101 Wh</td><td>15.3 s / 0.095 Wh</td></tr></tbody></table></div>
+<p class="muted">Detector AP50: rice 0.980, barnyard grass 0.769 (the weed that looks most like rice), broadleaf 0.847, sedge 0.822.</p>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><video controls muted playsinline preload="none" poster="../assets/img/poster/paddy_row_sim.jpg" src="../assets/video/paddy_row_sim.mp4" aria-label="Weeding robot clears a rice row"></video></div><figcaption><b>Weeding robot clears a rice row</b> · 1:05. The robot drives the row, the detector finds weeds between the rice plants and the arm pulls them into the basket.</figcaption></figure>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><video controls muted playsinline preload="none" poster="../assets/img/poster/paddy_field_sim.jpg" src="../assets/video/paddy_field_sim.mp4" aria-label="Weeding robot in a small field"></video></div><figcaption><b>Weeding robot in a small field</b> · 1:02. Auto mode over a small paddy field: drive, detect, stop, pull, drop.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/paddy_detections_sim.jpg" alt="Detections on a validation field." width="640" height="480" loading="lazy" decoding="async"></div><figcaption>Detections on a validation field.</figcaption></figure></div>
+</div><div class="cs-sec" id="firmware" data-spy><h2><span class="n">05</span>Firmware, phone app and control (2026)</h2>
+<p>For the rebuild I wrote new firmware, a new phone app and a new detector, and ran the firmware in the loop with the
+simulator. The same C++ core compiles for the ESP32 and for a software-in-the-loop build that steps with Gazebo.</p>
+<figure class="pipe rv" role="group" aria-label="Weeding robot software"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><div class="row"><div class="pst hl"><div class="h">Phone web app</div><ul><li>joystick (20 Hz), STOP, manual / auto</li><li>live camera</li><li>YOLO11n in the browser (onnxruntime-web)</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst"><div class="h">Wi-Fi WebSocket</div><ul><li>detections + commands</li><li>link watchdog</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Firmware core (C++17)</div><ul><li>weed map in the odometry frame</li><li>auto-row state machine</li><li>drive PI + heading hold; arm PID + IK</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst hl"><div class="h">Hardware layer</div><ul><li>ESP32: PWM, encoders, AS5600, IMU</li><li>or SITL: UDP lockstep every 10 ms of sim time</li></ul></div><div class="parr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="pst"><div class="h">Robot</div><ul><li>4 gearmotor wheels</li><li>4-joint arm + gripper</li><li>Gazebo paddy (2026)</li></ul></div></div><figcaption>All blocks in orange are mine (2026 rebuild). The ESP32 build is compile-checked only; it has not run on the robot.</figcaption></figure>
+<div class="cols">
+<div class="box"><h4>Drive</h4><p>Skid-steer wheel PI with back-EMF feed-forward, gyro heading hold, odometry: 0.7&nbsp;% error over a straight run (SITL).</p></div>
+<div class="box"><h4>Arm</h4><p>PID with gravity and velocity feed-forward, synchronised trapezoid moves and inverse kinematics: poses within about 1&nbsp;mm.</p></div>
+<div class="box"><h4>Feeling the pull</h4><p>The hobby-servo gripper cannot sense a grip, so the firmware estimates the tool force from the arm PID's effort through the arm Jacobian: a real pull reads 5–11&nbsp;N, an empty grasp 0.55–0.68&nbsp;N. Below 1.5&nbsp;N the weed stays in the map for a retry.</p></div>
+<div class="box"><h4>Safety</h4><p>Link watchdog, tilt and battery faults. Joystick commands expire after 0.3&nbsp;s; in auto mode a lost link pauses the row.</p></div>
+</div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>False detections caused 24 empty grasps in 15&nbsp;m of row when 2 hits confirmed a weed.</p></div><div><div class="k s">Solution</div><p>A weed is picked only after 3 detections from different views, at least one with confidence ≥ 0.5; frames taken while standing still count once. Weeds within 4.5&nbsp;cm of a rice stem are skipped.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Boxes around the whole plant missed the stem by about 4&nbsp;cm RMS, more than the gripper's 2.5&nbsp;cm capture radius.</p></div><div><div class="k s">Solution</div><p>The detector is trained to box the <b>stem base</b>, not the plant.</p></div></div>
+<div class="kstats"><div class="kstat rv"><div class="v">1.1<small>s</small></div><div class="l">to a stop after the phone went silent (link flagged lost 0.8&nbsp;s in); row resumed 0.1&nbsp;s after it came back</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">29</div><div class="l">firmware unit checks: PID, trapezoids, FK/IK, gravity torque, camera projection, closed loop</div></div><div class="kstat rv"><div class="v">88<small>%</small></div><div class="l">of the ESP32's 1.3&nbsp;MB app partition used by the sketch</div></div></div>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Wheels</th><th>Ground</th><th>Speed (m/s)</th><th>Slip</th><th>Power (W)</th></tr></thead><tbody><tr><td>lugged</td><td>flat</td><td class="num">0.246</td><td class="num">1.6 %</td><td class="num">70</td></tr><tr><td>lugged</td><td>5 % grade</td><td class="num">0.242</td><td class="num">3.0 %</td><td class="num">82</td></tr><tr><td>smooth</td><td>flat</td><td class="num">0.144</td><td class="num">37 %</td><td class="num">69</td></tr><tr><td>smooth</td><td>5 % grade</td><td class="num">0.012, stalled</td><td class="num">95 %</td><td class="num">74</td></tr></tbody></table></div>
+<p class="muted" style="font-size:.88rem">Traction in mud at 0.25&nbsp;m/s commanded (Sim). The calculation predicted it: 18.2&nbsp;N of traction needed on the grade, 176&nbsp;N available with lugs and 13.6&nbsp;N with smooth wheels.</p>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/paddy_camera_sim.jpg" alt="What the phone app sees: the robot camera looking down at the work strip, with the gripper over the rice row." width="640" height="480" loading="lazy" decoding="async"></div><figcaption>What the phone app sees: the robot camera looking down at the work strip, with the gripper over the rice row.</figcaption></figure><figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/paddy_arm_sim.jpg" alt="Close-up of the rebuilt robot: lugged wheels, the four-link arm and the weed basket on the deck." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Close-up of the rebuilt robot: lugged wheels, the four-link arm and the weed basket on the deck.</figcaption></figure></div>
+</div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="hexadrop.html"><small>← Previous</small>HexaDrop: 15 L spraying hexacopter</a>
+        <a class="r" href="crop-reaper.html"><small>Next →</small>Motorised crop reaper</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

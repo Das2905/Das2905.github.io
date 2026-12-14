@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HexaDrop: 15 L agricultural spraying hexacopter · Sourav Das</title>
+<meta name="description" content="A six-arm airframe for a 15 L spray payload, checked for mass, thrust, energy and arm resonance, then turned into the PX4 model of an autonomous spraying drone.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/hexadrop.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HexaDrop: 15 L agricultural spraying hexacopter · Sourav Das">
+<meta property="og:description" content="A six-arm airframe for a 15 L spray payload, checked for mass, thrust, energy and arm resonance, then turned into the PX4 model of an autonomous spraying drone.">
+<meta property="og:url" content="https://das2905.github.io/projects/hexadrop.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/p/hexa_vehicle.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="../assets/js/viewer.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / HexaDrop: 15 L spraying hexacopter</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev cad" title="rendered from the original CAD model">CAD</span><span class="ev calc" title="hand or scripted calculation">Calc</span><span class="ev fea" title="finite-element analysis">FEA</span></div>
+    <h1>HexaDrop: 15 L agricultural spraying hexacopter</h1>
+    <p class="sub">A six-arm airframe for a 15 L spray payload, checked for mass, thrust, energy and arm resonance, then turned into the PX4 model of an autonomous spraying drone.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/Agricultural-Drone-Spraying-simulation" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: drone simulation</a><a class="btn small" href="../assets/docs/reports/04_agricultural_hexacopter.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg> Report 04: hexacopter</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">04/2023 – 05/2023 · 2026 analysis</div></div>
+      <div><div class="k">Context</div><div class="t">Personal project</div></div>
+      <div><div class="k">My role</div><div class="t">Airframe design, calculations, FEA</div></div>
+      <div><div class="k">Tools</div><div class="t">SolidWorks, ANSYS, Python FEA, propulsion data</div></div>
+      <div><div class="k">Status</div><div class="t">Design + simulation; not built</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/cad_hexacopter.jpg" src="../assets/video/cad_hexacopter.mp4" aria-label="HexaDrop airframe: exploded assembly"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev cad" title="rendered from the original CAD model">CAD</span> &nbsp;<b>HexaDrop airframe: exploded assembly</b> · 0:14. 264 solids: CFRP plates and arms, root clamps, motors and props, 15 L tank, spray boom, landing gear.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#design">Airframe</a><a href="#mass">Mass, thrust and propulsion (2026)</a><a href="#arm">Arm structure and resonance</a><a href="#mission">Flown in simulation</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>A spraying hexacopter that carries up to <b>15&nbsp;L</b> of crop-protection liquid and sprays it in lanes over the field,
+with a 2:1 thrust-to-weight target at full load. I designed the six-arm airframe in SolidWorks in 2023 and in 2026
+re-checked it from the CAD and flew the same aircraft in simulation.</p>
+<figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><video muted loop playsinline data-autoplay preload="none" controls poster="../assets/img/poster/cad_hexacopter.jpg" src="../assets/video/cad_hexacopter.mp4" aria-label="HexaDrop airframe: exploded assembly"></video></div><figcaption><b>HexaDrop airframe: exploded assembly</b> · 0:14. 264 solids: CFRP plates and arms, root clamps, motors and props, 15 L tank, spray boom, landing gear.</figcaption></figure>
+</div><div class="cs-sec" id="design" data-spy><h2><span class="n">02</span>Airframe</h2>
+<p>CFRP centre plates, Ø25 × 2&nbsp;mm CFRP arms in aluminium root clamps, 600&nbsp;mm rotor radius, HDPE tank above the plates,
+a six-nozzle spray boom and a front camera: <b>264 solids</b>, envelope 1358.8 × 1568 × 677&nbsp;mm. In 2023 I verified the frame
+with FEA, studied propulsion with ANSYS CFD and endurance analysis including rotor-wake interference, and flew waypoint
+and Return-to-Launch missions under 10&nbsp;min in PX4 SITL.</p>
+<div class="viewer rv" data-model="../assets/models/hexacopter.glb" data-up="z">
+  <div class="stage">
+    <span class="vtag"><span class="ev cad" title="rendered from the original CAD model">CAD</span></span>
+    <div class="start" style="background-image:url('../assets/img/poster/cad_hexacopter.jpg')"><button class="btn primary" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+      Open the 3D model · 685 KB</button></div>
+    <div class="load">loading the model…</div>
+    <div class="parts" aria-label="Parts"></div>
+    <span class="hint">drag: rotate · scroll/pinch: zoom · right-drag: pan</span>
+  </div>
+  <div class="bar">
+    <b style="font-size:.9rem">HexaDrop airframe (264 solids, grouped)</b>
+    <label>Explode <input type="range" name="explode" min="0" max="100" value="0" disabled aria-label="Explode the assembly"></label>
+    <label>Section <input type="range" name="section" min="0" max="100" value="100" disabled aria-label="Section cut position"></label>
+    <button type="button" data-act="parts" aria-pressed="false">Parts</button>
+    <button type="button" data-act="rotate" aria-pressed="true">Auto-rotate</button>
+    <button type="button" data-act="reset">Reset</button>
+    <button type="button" data-act="fs">Fullscreen</button>
+  </div>
+</div>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><img src="../assets/img/p/hexa_vehicle.jpg" alt="Airframe with tank and spray boom." width="1600" height="524" loading="lazy" decoding="async"></div><figcaption>Airframe with tank and spray boom.</figcaption></figure><figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_ah_000.png" alt="AH-000-A: general arrangement." width="2000" height="1414" loading="lazy" decoding="async"></div><figcaption>AH-000-A: general arrangement.</figcaption></figure></div>
+</div><div class="cs-sec" id="mass" data-spy><h2><span class="n">03</span>Mass, thrust and propulsion (2026)</h2>
+<p>Mass and centre of gravity come from the CAD: volumes × material densities, tank filled from the bottom.</p>
+<div class="kstats"><div class="kstat rv"><div class="v">12.0 / 27.0<small>kg</small></div><div class="l">dry / with 15&nbsp;L (Calc from CAD)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">4.7<small>mm</small></div><div class="l">CoG behind the rotor centroid at full tank: 2.8&nbsp;% thrust split to trim</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">9.0<small>kgf</small></div><div class="l">thrust per rotor for 2:1 at full load (hover 4.5&nbsp;kgf)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">1.91</div><div class="l">T/W with T-Motor MN605-S + 22-inch props, 6 × 8.6&nbsp;kgf; hover at 52&nbsp;% thrust</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div></div>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Option</th><th>Max thrust per rotor</th><th>T/W at 27 kg</th><th>Tip gap</th></tr></thead><tbody><tr><td>CAD props, Ø381 mm class</td><td class="num">4.0 kg</td><td class="num">0.89</td><td class="num">219 mm</td></tr><tr><td>MN605-S + P21 × 6.3</td><td class="num">7.65 kg</td><td class="num">1.70</td><td class="num">67 mm (12.6 % of D)</td></tr><tr><td>MN605-S + P22 × 6.6</td><td class="num">8.6 kg</td><td class="num">1.91</td><td class="num">41 mm (7 % of D)</td></tr></tbody></table></div>
+<h3>Design evolution</h3>
+<div class="steps" tabindex="0" aria-label="Design evolution, scroll sideways"><div class="step"><div class="s">2023</div><h4>15 L design target</h4><p>Six-arm airframe for a 15&nbsp;kg (15&nbsp;L) payload, FEA-checked, about 1.9:1 thrust-to-weight.</p></div><div class="step"><div class="s">2026 · CHECK</div><h4>CAD props too small</h4><p>The Ø368&nbsp;mm props are rated about 4&nbsp;kgf: below hover thrust with a full tank.</p></div><div class="step"><div class="s">2026 · PX4 MODEL</div><h4>MN605-S + P22</h4><p>T/W 1.91 at 27&nbsp;kg: the airframe flown in the simulation (hover 52&nbsp;%).</p></div><div class="step"><div class="s">2026 · TRADE-OFF</div><h4>Tip gap and endurance</h4><p>P22 tips sit 7&nbsp;% of D apart (10&nbsp;% usual); the CAD battery hovers only 2.0&nbsp;min. A production version: P21 + 22&nbsp;Ah 12S + 10&nbsp;L fill: T/W 1.61, 13.3&nbsp;min.</p></div></div>
+</div><div class="cs-sec" id="arm" data-spy><h2><span class="n">04</span>Arm structure and resonance</h2>
+<p>One arm modelled from the CAD tube (Ø25 × 2&nbsp;mm CF, 441&nbsp;mm clamp to motor) with the motor, prop and mount lumped at
+the tip; P2 tetrahedra on four meshes (43k → 285k DOF), checked against a cantilever hand calculation (46.1&nbsp;Hz, 3.63&nbsp;mm).</p>
+<div class="kstats"><div class="kstat rv"><div class="v">47.3<small>Hz</small></div><div class="l">first bending mode with the CAD motor (36.8&nbsp;Hz with the MN605-S): below the 1P band, crossed only at spin-up</div><span class="ev fea" title="finite-element analysis">FEA</span></div><div class="kstat rv"><div class="v">46<small>MPa</small></div><div class="l">root bending stress at 2:1 thrust, 3.5&nbsp;mm tip deflection</div><span class="ev fea" title="finite-element analysis">FEA</span></div><div class="kstat rv"><div class="v">704<small>Hz</small></div><div class="l">second bending mode, above 2P (≤ 396&nbsp;Hz)</div><span class="ev fea" title="finite-element analysis">FEA</span></div></div>
+</div><div class="cs-sec" id="mission" data-spy><h2><span class="n">05</span>Flown in simulation</h2>
+<p>The mass, inertia, centre of gravity and rotor, nozzle and camera positions above went straight into a Gazebo model
+and a matching PX4 airframe. PX4 flies it through a fully autonomous spraying mission run by my ROS&nbsp;2 nodes.</p>
+<div class="kstats"><div class="kstat rv"><div class="v">52<small>%</small></div><div class="l">hover thrust at 27&nbsp;kg with the MN605-S + P22 set</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">3.5<small>cm</small></div><div class="l">RMS cross-track error at 4&nbsp;m/s on the spray lanes</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">99.8<small>%</small></div><div class="l">of 7,530 plants dosed to ≥ 80&nbsp;% of target</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><video controls muted playsinline preload="none" poster="../assets/img/poster/drone_mission_sim.jpg" src="../assets/video/drone_mission_sim.mp4" aria-label="Autonomous spraying mission, PX4 + ROS 2"></video></div><figcaption><b>Autonomous spraying mission, PX4 + ROS 2</b> · 2:24. Gazebo + PX4 SITL: take-off, 13 spray lanes with YOLO spot spraying, two safety stops for a worker and a dog, return and precision landing.</figcaption></figure>
+<p style="margin-top:14px"><a class="btn small" href="spraying-drone-autonomy.html">The autonomy: PX4 + ROS 2, YOLO, coverage planning, safety stops →</a></p>
+</div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="spraying-drone-autonomy.html"><small>← Previous</small>Autonomous spraying drone: PX4 + ROS 2 + YOLO</a>
+        <a class="r" href="paddy-weeding-robot.html"><small>Next →</small>IoT Wi-Fi weeding robot for paddy fields</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>

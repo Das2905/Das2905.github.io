@@ -1,0 +1,434 @@
+{
+"p/headshot.jpg": [
+600,
+600
+],
+"p/go2_fig28_hw.jpg": [
+1386,
+780
+],
+"p/go2_photo.jpg": [
+1512,
+1940
+],
+"p/go2_cam_view.jpg": [
+1600,
+1109
+],
+"p/go2_obstacle.jpg": [
+1222,
+678
+],
+"p/go2_marker_cad.jpg": [
+1222,
+685
+],
+"p/powder_photo_spread.jpg": [
+1600,
+1534
+],
+"p/powder_build_chamber.jpg": [
+1200,
+900
+],
+"p/powder_build_platform.jpg": [
+1200,
+900
+],
+"p/powder_printed_unit.jpg": [
+1200,
+675
+],
+"p/powder_retrofit_spread.jpg": [
+1200,
+1154
+],
+"p/powder_standard_spread.jpg": [
+549,
+1092
+],
+"p/powder_weigh_before.jpg": [
+611,
+559
+],
+"p/powder_weigh_after.jpg": [
+622,
+645
+],
+"p/powder_upper_in_machine.jpg": [
+871,
+1200
+],
+"p/powder_reva_render.jpg": [
+1400,
+800
+],
+"p/powder_revb_render.jpg": [
+1400,
+1000
+],
+"p/powder_asm.jpg": [
+1600,
+759
+],
+"p/powder_plates.jpg": [
+984,
+391
+],
+"p/powder_section.jpg": [
+1600,
+536
+],
+"p/g1_gripper_assembly.jpg": [
+1347,
+818
+],
+"p/ur10_robot.jpg": [
+1479,
+586
+],
+"p/ur10_rviz_lift.jpg": [
+1054,
+847
+],
+"p/ur10_rviz_place.jpg": [
+1064,
+849
+],
+"p/ur10_carry.jpg": [
+1280,
+720
+],
+"p/ur10_detection.jpg": [
+1280,
+720
+],
+"p/ur10_sorted.jpg": [
+1280,
+720
+],
+"p/ur10_steel_flagged.jpg": [
+1280,
+720
+],
+"p/bed_robot.jpg": [
+1600,
+728
+],
+"p/bed_layout.jpg": [
+1600,
+1335
+],
+"p/bed_corridor_person.jpg": [
+1280,
+720
+],
+"p/bed_patient_room.jpg": [
+1280,
+720
+],
+"p/bed_wrong_door.jpg": [
+1280,
+720
+],
+"p/convoy_patient_pass.jpg": [
+1600,
+900
+],
+"p/convoy_person_stop.jpg": [
+1600,
+900
+],
+"p/convoy_store_exit.jpg": [
+1600,
+900
+],
+"p/hexa_cad.jpg": [
+1600,
+737
+],
+"p/hexa_spray.jpg": [
+1556,
+406
+],
+"p/hexa_vehicle.jpg": [
+1600,
+524
+],
+"p/drone_spraying.jpg": [
+1280,
+720
+],
+"p/drone_sprayer_off.jpg": [
+1280,
+720
+],
+"p/drone_landing.jpg": [
+1280,
+720
+],
+"p/paddy_cad.jpg": [
+1600,
+736
+],
+"p/paddy_in_field_sim.jpg": [
+1280,
+720
+],
+"p/paddy_arm_sim.jpg": [
+1280,
+720
+],
+"p/paddy_camera_sim.jpg": [
+640,
+480
+],
+"p/paddy_detections_sim.jpg": [
+640,
+480
+],
+"p/reaper_cad.jpg": [
+1600,
+738
+],
+"p/reaper_cutter.jpg": [
+1008,
+394
+],
+"p/fs_render.jpg": [
+1500,
+844
+],
+"p/fs_frame.jpg": [
+1500,
+844
+],
+"p/fs_top.jpg": [
+1500,
+844
+],
+"p/fs_front.jpg": [
+1500,
+844
+],
+"p/fs_rear.jpg": [
+1500,
+844
+],
+"p/cae_crash.jpg": [
+1600,
+752
+],
+"p/cae_cfd_cases.jpg": [
+1598,
+734
+],
+"p/cae_cfd_geom.jpg": [
+1375,
+804
+],
+"p/cae_cfd_mesh.jpg": [
+724,
+343
+],
+"dwg/go2_architecture.png": [
+2000,
+1150
+],
+"dwg/go2_follower_meas.png": [
+2000,
+1200
+],
+"dwg/go2_follower_tracking.png": [
+1367,
+1163
+],
+"dwg/go2_ref_map.png": [
+1848,
+1764
+],
+"dwg/go2_rpp_tracking.png": [
+2000,
+1989
+],
+"dwg/go2_wait_replan.png": [
+2000,
+1025
+],
+"dwg/go2_apriltag_pipeline.png": [
+2000,
+700
+],
+"dwg/go2_obstacle_run.png": [
+1346,
+902
+],
+"dwg/go2_drift.png": [
+2000,
+1263
+],
+"dwg/go2_integrated.png": [
+1259,
+874
+],
+"dwg/powder_schematic.png": [
+1289,
+484
+],
+"dwg/powder_function.png": [
+1816,
+560
+],
+"dwg/powder_dem_vs_test.png": [
+2000,
+560
+],
+"dwg/powder_fea_upper.png": [
+1350,
+630
+],
+"dwg/powder_push_force.png": [
+930,
+540
+],
+"dwg/powder_platform_check.png": [
+1008,
+1120
+],
+"dwg/g1_fea_finger.png": [
+1650,
+720
+],
+"dwg/g1_training_curves.png": [
+1540,
+1008
+],
+"dwg/g1_reachability.png": [
+1430,
+660
+],
+"dwg/ur10_dashboard.png": [
+1760,
+1144
+],
+"dwg/ur10_compensator.png": [
+1540,
+1792
+],
+"dwg/convoy_map_before_after.png": [
+2000,
+628
+],
+"dwg/convoy_map_vs_truth.png": [
+1778,
+1508
+],
+"dwg/drone_coverage.png": [
+940,
+620
+],
+"dwg/cae_cfd_pressure.png": [
+761,
+419
+],
+"dwg/fs_torsion_beam.png": [
+984,
+792
+],
+"dwg/dwg_ug_000.png": [
+1818,
+1286
+],
+"dwg/dwg_ug_004.png": [
+1818,
+1286
+],
+"dwg/dwg_ug_007.png": [
+1818,
+1286
+],
+"dwg/dwg_rw_000.png": [
+2000,
+1414
+],
+"dwg/dwg_rw_120.png": [
+1818,
+1286
+],
+"dwg/dwg_hb_000.png": [
+2000,
+1414
+],
+"dwg/dwg_hb_100.png": [
+1818,
+1286
+],
+"dwg/dwg_ah_000.png": [
+2000,
+1414
+],
+"dwg/dwg_gm_100.png": [
+1818,
+1286
+],
+"dwg/dwg_cr_000.png": [
+2000,
+1414
+],
+"dwg/dwg_cr_120.png": [
+1818,
+1286
+],
+"dwg/dwg_fs_000.png": [
+2000,
+1414
+],
+"dwg/dwg_fs_210.png": [
+1818,
+1286
+],
+"dwg/dwg_ct_120.png": [
+1818,
+1286
+],
+"dwg/dwg_hl_100.png": [
+2000,
+1412
+],
+"dwg/dwg_hl_200.png": [
+2000,
+1412
+],
+"dwg/dwg_powder_upper_4.png": [
+800,
+570
+],
+"dwg/dwg_powder_lower_1.png": [
+800,
+570
+],
+"dwg/dwg_hiq_000.png": [
+2000,
+1414
+],
+"dwg/dwg_hiq_008.png": [
+2000,
+1414
+],
+"p/g1_partnet.jpg": [
+1280,
+720
+],
+"p/g1_reject.jpg": [
+1280,
+720
+],
+"p/g1_recover_look.jpg": [
+1280,
+720
+],
+"p/g1_corner_push.jpg": [
+1280,
+720
+]
+}

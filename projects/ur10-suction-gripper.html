@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compliant suction gripper for a UR10 and a sorting cell · Sourav Das</title>
+<meta name="description" content="A bellows suction gripper with a spring-loaded level compensator and Schunk quick-change, sized by calculation and validated in a Gazebo/MoveIt 2 sorting cell.">
+<meta name="author" content="Sourav Das">
+<link rel="canonical" href="https://das2905.github.io/projects/ur10-suction-gripper.html">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Compliant suction gripper for a UR10 and a sorting cell · Sourav Das">
+<meta property="og:description" content="A bellows suction gripper with a spring-loaded level compensator and Schunk quick-change, sized by calculation and validated in a Gazebo/MoveIt 2 sorting cell.">
+<meta property="og:url" content="https://das2905.github.io/projects/ur10-suction-gripper.html">
+<meta property="og:image" content="https://das2905.github.io/assets/img/poster/cad_ur10_gripper_revB.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="../assets/js/viewer.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav solid">
+<div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Sourav Das, home"><span class="mark">SD</span><span>Sourav Das</span></a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#robotics">Robotics</a></li><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#videos">Videos</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+  <a class="btn small primary cta" href="../assets/docs/Sourav_Das_CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>CV</a>
+</div>
+</header>
+<main id="main">
+<section class="cs-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="../index.html#projects">Projects</a> / UR10 compliant suction gripper &amp; sorting cell</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><span class="ev cad" title="rendered from the original CAD model">CAD</span><span class="ev calc" title="hand or scripted calculation">Calc</span><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div>
+    <h1>Compliant suction gripper for a UR10 and a sorting cell</h1>
+    <p class="sub">A bellows suction gripper with a spring-loaded level compensator and Schunk quick-change, sized by calculation and validated in a Gazebo/MoveIt 2 sorting cell.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn small" href="https://github.com/Das2905/vacuum-sorting-cell" rel=noopener><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub: vacuum-sorting-cell</a><a class="btn small" href="../assets/docs/reports/01_ur10_vacuum_gripper.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg> Report 01: UR10 gripper</a></div>
+    <div class="cs-meta">
+      <div><div class="k">Period</div><div class="t">07/2025 – 12/2026</div></div>
+      <div><div class="k">Context</div><div class="t">Personal project</div></div>
+      <div><div class="k">My role</div><div class="t">Gripper design, calculations, drawings, validation cell</div></div>
+      <div><div class="k">Tools</div><div class="t">Fusion 360, CadQuery, tolerance stack-ups, spring and fit calculations</div></div>
+      <div><div class="k">Status</div><div class="t">Design + simulation; not built</div></div>
+    </div>
+    <div class="cs-media rv"><video controls muted playsinline preload="metadata" poster="../assets/img/poster/cad_ur10_gripper_revB.jpg" src="../assets/video/cad_ur10_gripper_revB.mp4" aria-label="UR10 compliant gripper rev. B: exploded"></video></div><p class="muted" style="font-size:.86rem;margin-top:10px"><span class="ev cad" title="rendered from the original CAD model">CAD</span> &nbsp;<b>UR10 compliant gripper rev. B: exploded</b> · 0:14. Quick-change adapter, rotary stage, body, bronze bushing, spring-loaded piston, cup holder and Ø60 bellows cup.</p>
+  </div>
+</section>
+<section style="padding-top:30px">
+  <div class="wrap cs-layout">
+    <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#overview">Objective</a><a href="#design">Design</a><a href="#calc">Sizing calculations</a><a href="#revb">Rev. B: design review (2026)</a><a href="#cell">Validation: sorting cell in simulation</a></aside>
+    <div><div class="cs-sec" id="overview" data-spy><h2><span class="n">01</span>Objective</h2>
+<p>A UR10 has to pick plastic bags of 2–5&nbsp;kg from the top, turn them to the drop orientation and place them.
+The gripper must be <b>compliant</b>, so the robot does not have to hit each bag's surface exactly, and
+<b>quick-changeable</b>, so tools can be swapped without re-teaching.</p>
+<div class="figs two"><figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><img src="../assets/img/p/ur10_robot.jpg" alt="UR10 with my gripper (Fusion 360 assembly)." width="1479" height="586" loading="lazy" decoding="async"></div><figcaption>UR10 with my gripper (Fusion 360 assembly).</figcaption></figure><figure class="rv"><div class="fm white"><img src="../assets/img/dwg/ur10_compensator.png" alt="Level-compensator section schematic: spring-loaded piston with a vacuum through-bore." width="1540" height="1792" loading="lazy" decoding="async"></div><figcaption>Level-compensator section schematic: spring-loaded piston with a vacuum through-bore.</figcaption></figure></div>
+</div><div class="cs-sec" id="design" data-spy><h2><span class="n">02</span>Design</h2>
+<p>Chain from the robot: UR10 → ISO&nbsp;A50 adapter → Schunk <b>SWK-011 / SWA-011</b> quick-change → my mount
+plate (spigot Ø24.9 centres it, Ø3 dowel at R20 clocks it, 4 × M5) → body → 22&nbsp;mm bronze bushing →
+<b>spring-loaded piston</b> (Ø12 rod, Ø28 head in a Ø30 bore, 15&nbsp;mm stroke) → Ø8 vacuum bore → cup holder →
+<b>Ø40 bellows cup</b>. Tool centre point 230&nbsp;mm from the flange.</p>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Uneven bag tops: a rigid tool would crash or lose the seal.</p></div><div><div class="k s">Solution</div><p>The piston yields axially against the spring; the vacuum path runs through the piston, so compliance does not cost a hose loop.</p></div></div>
+<div class="ps rv"><div><div class="k c">Challenge</div><p>Radial play of the piston moves the cup lip off the planned point.</p></div><div><div class="k s">Solution</div><p>Tolerance stack-up along the real chain: the modelled 0.1&nbsp;mm bushing clearance gives 776&nbsp;µm worst case; an Ø12 <b>H7/g6</b> fit cuts it to <b>311&nbsp;µm</b>.</p></div></div>
+</div><div class="cs-sec" id="calc" data-spy><h2><span class="n">03</span>Sizing calculations</h2>
+<div class="tblw rv"><table class="tbl"><thead><tr><th>Item</th><th>Calculation</th><th>Result</th></tr></thead><tbody><tr><td>Holding force</td><td>F = Δp·A = 60 kPa × π (0.020 m)²</td><td><b>75.4 N</b></td></tr><tr><td>Rated payload, one Ø40 cup</td><td>m = F / [S (g + a/µ)], S 2, a 2 m/s², µ 0.5 (top grip, sideways acceleration governs)</td><td><b>2.73 kg</b> → a 5 kg bag needs Ø60 or 2 × Ø40</td></tr><tr><td>Ejector</td><td>cup + Ø8 bore + 1 m hose ≈ 26 cm³ to −60 kPa in 0.2 s</td><td>≥ 6.9 l/min</td></tr><tr><td>Fastener fit</td><td>M5 in Ø5.5: 5.5 ≥ 5.0 + 0.2 + 0.3</td><td>assembles first time; screw SF ≈ 39</td></tr><tr><td>Radial TCP stack-up</td><td>worst case along body, bushing, piston, cup</td><td>776 → 311 µm with H7/g6</td></tr></tbody></table></div>
+<div class="figs two"><figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_ug_004.png" alt="Drawing UG-004-B: mount plate, datums A (screw face) and B (spigot Ø24.9)." width="1818" height="1286" loading="lazy" decoding="async"></div><figcaption>Drawing UG-004-B: mount plate, datums A (screw face) and B (spigot Ø24.9).</figcaption></figure><figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_ug_007.png" alt="Drawing UG-007-B: piston." width="1818" height="1286" loading="lazy" decoding="async"></div><figcaption>Drawing UG-007-B: piston.</figcaption></figure></div>
+</div><div class="cs-sec" id="revb" data-spy><h2><span class="n">04</span>Rev. B: design review (2026)</h2>
+<p>An engineering review of the original model against the 5&nbsp;kg requirement led to rev.&nbsp;B (calculated, not built):</p>
+<div class="kstats"><div class="kstat rv"><div class="v">5.22<small>kg</small></div><div class="l">safe payload with a Ø60 bellows cup (Ø40: 2.32&nbsp;kg)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">±0.25<small>mm</small></div><div class="l">cup-lip error with H7/g6 + 30&nbsp;mm bushing (was ±0.78), Cpk 1.71</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">16.6:1</div><div class="l">load inertia ratio with a 20:1 planetary on the rotary stage (66.5:1 direct)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div><div class="kstat rv"><div class="v">15<small>ppm</small></div><div class="l">picks bottoming out when the wrist camera measures the bag top (3.8&nbsp;% at a fixed height)</div><span class="ev calc" title="hand or scripted calculation">Calc</span></div></div>
+<p>Spring: 1.6&nbsp;mm music wire, Ø20, 5.5 coils, 1.517&nbsp;N/mm, fatigue safety 1.49. Body (EN AW-6061-T6) FEA 1.17&nbsp;MPa;
+tool + bag 6.31&nbsp;kg of the UR10's 10&nbsp;kg.</p>
+<figure class="rv"><div class="fm"><span class="ev cad" title="rendered from the original CAD model">CAD</span><video muted loop playsinline data-autoplay preload="none" controls poster="../assets/img/poster/cad_ur10_gripper_revB.jpg" src="../assets/video/cad_ur10_gripper_revB.mp4" aria-label="UR10 compliant gripper rev. B: exploded"></video></div><figcaption><b>UR10 compliant gripper rev. B: exploded</b> · 0:14. Quick-change adapter, rotary stage, body, bronze bushing, spring-loaded piston, cup holder and Ø60 bellows cup.</figcaption></figure>
+<div class="viewer rv" data-model="../assets/models/ur10_gripper_revB.glb" data-up="z">
+  <div class="stage">
+    <span class="vtag"><span class="ev cad" title="rendered from the original CAD model">CAD</span></span>
+    <div class="start" style="background-image:url('../assets/img/poster/cad_ur10_gripper_revB.jpg')"><button class="btn primary" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg>
+      Open the 3D model · 1.1 MB</button></div>
+    <div class="load">loading the model…</div>
+    <div class="parts" aria-label="Parts"></div>
+    <span class="hint">drag: rotate · scroll/pinch: zoom · right-drag: pan</span>
+  </div>
+  <div class="bar">
+    <b style="font-size:.9rem">UR10 compliant gripper rev. B</b>
+    <label>Explode <input type="range" name="explode" min="0" max="100" value="0" disabled aria-label="Explode the assembly"></label>
+    <label>Section <input type="range" name="section" min="0" max="100" value="100" disabled aria-label="Section cut position"></label>
+    <button type="button" data-act="parts" aria-pressed="false">Parts</button>
+    <button type="button" data-act="rotate" aria-pressed="true">Auto-rotate</button>
+    <button type="button" data-act="reset">Reset</button>
+    <button type="button" data-act="fs">Fullscreen</button>
+  </div>
+</div>
+<figure class="rv"><div class="fm white"><img src="../assets/img/dwg/dwg_ug_000.png" alt="Drawing UG-000-B: assembly rev. B with parts list (8 drawings in the set)." width="1818" height="1286" loading="lazy" decoding="async"></div><figcaption>Drawing UG-000-B: assembly rev. B with parts list (8 drawings in the set).</figcaption></figure>
+</div><div class="cs-sec" id="cell" data-spy><h2><span class="n">05</span>Validation: sorting cell in simulation</h2>
+<p>To check the gripper in use, I built a ROS&nbsp;2 sorting cell around it in Gazebo: MoveIt&nbsp;2 plans the motions, a
+YOLO model on the wrist camera finds the parts and every motion with a part on the cup stays inside the holding limit of
+this design study (1&nbsp;m/s² sideways, 2&nbsp;m/s² vertical).</p>
+<p class="note blue">The cell uses a conservative suction model: pump-down to 56.3&nbsp;kPa abs, 31.8&nbsp;N holding force
+and a 0.89&nbsp;kg limit with safety factor 2.5, stricter than the 2.73&nbsp;kg of the original −60&nbsp;kPa study. Parts over
+the limit are recognised from the camera and deliberately left in place.</p>
+<div class="kstats"><div class="kstat rv"><div class="v">120 / 120</div><div class="l">objects handled correctly: 110 sorted, 10 overweight rejected</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">≤ 0.98<small>m/s²</small></div><div class="l">sideways cup acceleration with a part (limit 1.0)</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div><div class="kstat rv"><div class="v">16.6<small>s</small></div><div class="l">median pick-and-place cycle</div><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span></div></div>
+<figure class="rv"><div class="fm"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span><img src="../assets/img/p/ur10_carry.jpg" alt="Carry with the vacuum confirmed and the cup acceleration under both limits." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption>Carry with the vacuum confirmed and the cup acceleration under both limits.</figcaption></figure>
+<p style="margin-top:14px"><a class="btn small" href="ur10-sorting-cell.html">The robot cell: perception, MoveIt 2 motion, safety checks →</a></p>
+</div>
+      <div style="margin-top:30px"><div class="legend"><span class="item"><span class="ev real" title="physically built hardware or footage of the real robot">Real</span> physically built hardware or footage of the real robot</span><span class="item"><span class="ev test" title="measured on a built part or prototype">Test</span> measured on a built part or prototype</span><span class="item"><span class="ev calc" title="hand or scripted calculation">Calc</span> hand or scripted calculation</span><span class="item"><span class="ev fea" title="finite-element analysis">FEA</span> finite-element analysis</span><span class="item"><span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> simulation (Gazebo, MuJoCo, DEM, CFD)</span><span class="item"><span class="ev cad" title="rendered from the original CAD model">CAD</span> rendered from the original CAD model</span><span class="item"><span class="ev concept" title="design only, not built">Concept</span> design only, not built</span><span class="item"><span class="ev explainer" title="generated explainer video; each frame carries its own label">Explainer</span> generated explainer video; each frame carries its own label</span></div></div>
+      <nav class="next" aria-label="More projects">
+        <a href="g1-humanoid-autonomy.html"><small>← Previous</small>Humanoid G1: perception, learned grasp &amp; recovery</a>
+        <a class="r" href="ur10-sorting-cell.html"><small>Next →</small>UR10 sorting cell: MoveIt 2, YOLO &amp; holding limits</a>
+      </nav>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><button class="close" type="button" aria-label="Close">×</button><div class="box"></div></div>
+<footer><div class="wrap">
+  <span>© <span data-year>2026</span> Sourav Das · Erlangen, Germany</span>
+  <span>Evidence labels: <span class="ev real" title="physically built hardware or footage of the real robot">Real</span> <span class="ev test" title="measured on a built part or prototype">Test</span> <span class="ev calc" title="hand or scripted calculation">Calc</span> <span class="ev fea" title="finite-element analysis">FEA</span> <span class="ev sim" title="simulation (Gazebo, MuJoCo, DEM, CFD)">Sim</span> <span class="ev cad" title="rendered from the original CAD model">CAD</span> <span class="ev concept" title="design only, not built">Concept</span></span>
+  <span><a href="../privacy.html">Privacy</a> · <a href="https://github.com/Das2905">GitHub</a> · <a href="https://linkedin.com/in/souravdas19">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body></html>
